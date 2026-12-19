@@ -32,7 +32,7 @@
     ],
     "cvPdf": ""
   },
-  "profile": "**Applied Physics student** and **Director of Operations of Safe AI Philippines**. I study complex systems at the National Institute of Physics and work on how AI safety and governance apply to the Global South and to non-frontier AI contexts.",
+  "profile": "**Applied Physics student** and **Director of Operations of Safe AI Philippines**, building the country's AI safety and governance community from the ground up. Experienced in running fellowship-style programs, engaging legislators and local governments, and organizing AI safety events. Focused on how AI safety and governance apply to the Global South and non-frontier AI contexts.",
   "interests": "AI safety and governance in Global South and non-frontier AI contexts; complex systems and nonlinear dynamics; computational physics; responsible AI in education.",
   "sections": [
     {
@@ -48,8 +48,7 @@
           "dates": "Aug 2024 – Present",
           "bullets": [
             "Coursework: Theoretical Mechanics, Complex Variables & PDEs, Modern & Quantum Physics, Electrodynamics, Computational Physics, Physical Electronics, Differential Equations, Linear Algebra; *audited* Theory of Interest.",
-            "Computational physics in Python: eigenvalue problems by finite differences, root-finding methods.",
-            "**DOST Merit Scholar**."
+            "Computational physics in Python: eigenvalue problems by finite differences, root-finding methods."
           ]
         },
         {
@@ -159,16 +158,33 @@
             "**Policy:** Represented Safe AI Philippines in the congressional technical working group on the proposed *Artificial Intelligence Development and Regulation Act*, advocating for AI safety provisions (2026).",
             "**Local government:** Liaised with Cauayan City LGU officials on safeguarding the AI tools in its systems, launching local AI safety collaborations (Dec 2025).",
             "**Curriculum:** Designing the **Recursive Self-Improvement (RSI) Policython**, an 8-hour pilot for a Southeast Asian technical AI-governance course.",
-            "**Community:** Co-organizes *KapAIhan*, the AI Governance Kapihan Series of public AI talks, from guest relations to event logistics.",
+            "**Community building:** Coordinate the core team behind *KapAIhan*, the AI Governance Kapihan Series of public AI talks, from guest management to event logistics.",
             "**Field-building:** Take part in working sessions with PauseAI Global on growing the AI safety movement among Filipino organizers.",
             "**Operations:** Lead the volunteer team across communications and digital projects: a website revamp, expansion to Instagram and TikTok, a standard publication workflow, and an AI assistant for the organization.",
-            "**Fundraising:** Coordinate the core and fundraising teams in preparing investor pitches to sustain the organization."
+            "**Fundraising:** Secured a **BlueDot Impact Rapid Grant** (USD 700) to equip the organization's operations; coordinate the core and fundraising teams in preparing investor pitches."
           ],
           "links": [
             {
               "label": "Facebook",
               "url": "https://www.facebook.com/safeaiphilippines/"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talks",
+      "title": "Invited Talks",
+      "entries": [
+        {
+          "id": "talk-faith-ai",
+          "role": "Keynote Speaker",
+          "org": "*Bridging Faith and Frontier AI Risk in Asia*",
+          "meta": "AISA & Future of Life Institute, co-hosted by De La Salle University",
+          "place": "The Manila Hotel, PH",
+          "dates": "2026",
+          "bullets": [
+            "Delivered a keynote on **AI Safety in the Philippines** on behalf of Safe AI Philippines to ~35 **senior leaders** from the Catholic Church, AI, academia and civil society in the Philippines."
           ]
         }
       ]
@@ -409,6 +425,21 @@
       "title": "Scholarships & Grants",
       "entries": [
         {
+          "id": "gr-bluedot",
+          "role": "BlueDot Impact Rapid Grant, USD 700",
+          "org": "BlueDot Impact",
+          "dates": "Nov 2026",
+          "bullets": [
+            "Awarded funding to equip Safe AI Philippines' operations."
+          ]
+        },
+        {
+          "id": "gr-dost",
+          "role": "DOST Undergraduate Merit Scholar",
+          "org": "DOST-Science Education Institute",
+          "dates": "2024 – Present"
+        },
+        {
           "id": "gr-mehta",
           "role": "Mehta Fellow",
           "org": "Mehta Scholar Program",
@@ -532,8 +563,8 @@
       "value": "Program design, applicant review, stakeholder & government engagement, event operations, volunteer management"
     },
     {
-      "label": "Media",
-      "value": "Adobe Premiere Pro, Filmora, Canva, Microsoft Office, Google Workspace; film photography"
+      "label": "Communication & media",
+      "value": "Public speaking, social media content, Adobe Premiere Pro, Filmora, Canva, Microsoft Office, Google Workspace; film photography"
     }
   ],
   "frames": [
@@ -588,7 +619,7 @@
         "GWA 1.83 (1.00 = highest)",
         "Electrodynamics, quantum mechanics, theoretical mechanics, complex variables & PDEs",
         "Computational physics in Python: finite-difference eigenvalue problems, root-finding",
-        "DOST Merit Scholar"
+        "DOST Undergraduate Merit Scholar · 2024 – present"
       ]
     },
     {
@@ -611,10 +642,12 @@
       "voice": "AI safety isn't only a frontier-lab problem. It's ours too.",
       "facts": [
         "Director of Operations, Safe AI Philippines · Dec 2025 – present",
+        "Keynote, *Bridging Faith and Frontier AI Risk in Asia* (AISA & Future of Life Institute) · 2026",
         "Technical AI Safety course, BlueDot Impact · Dec 2025",
         "Delegate, EAGxSingapore · 2025 & 2026",
         "Leads the volunteer team across communications and digital projects",
-        "Working sessions with PauseAI Global on growing the movement among Filipino organizers"
+        "Working sessions with PauseAI Global on growing the movement among Filipino organizers",
+        "Secured a BlueDot Impact Rapid Grant (USD 700) for Safe AI Philippines · Nov 2026"
       ]
     },
     {
