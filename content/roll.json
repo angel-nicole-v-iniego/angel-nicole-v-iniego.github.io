@@ -1,0 +1,114 @@
+{
+  "_readme": "The Roll. Source scans live in content/roll/ (never modified); run `npm run roll` to publish them to public/roll/img/ (also runs on build). Order here = order on the strip. Captions render as tiny tracked caps: place · year · stock · camera. Alt text is DRAFT, written without identifying anyone. \"redact\" blurs a region (pixels in the 2000px scan) in the published copy only; delete it to undo. Remove a photo by deleting its entry.",
+  "rebate": "ANVI 400",
+  "photos": [
+    {
+      "id": "roll-01",
+      "file": "roll/roll-01.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "A concrete campus building with an arched entrance, a wide stair and clipped hedges under a clear blue sky.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-02",
+      "file": "roll/roll-02.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "A sculptural white-and-glass building rising behind a wide lawn, apartment towers beyond.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-03",
+      "file": "roll/roll-03.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "A woman in glasses and a white top smiles at the camera in a dim bar, a bag over her shoulder.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-05",
+      "file": "roll/roll-05.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "A flash-lit night selfie of two friends, red taillights glowing behind them.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38",
+      "redact": [
+        {
+          "x": 900,
+          "y": 413,
+          "w": 56,
+          "h": 30,
+          "why": "licence plate"
+        }
+      ]
+    },
+    {
+      "id": "roll-06",
+      "file": "roll/roll-06.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "Two people link arms and smile across a café table set with coffee and glasses of water.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-07",
+      "file": "roll/roll-07.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "Five people in blazers and office wear pose together in a conference hall.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-08",
+      "file": "roll/roll-08.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "Four friends lean in around a late-night table of food baskets and drinks.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-09",
+      "file": "roll/roll-09.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "Four people smile from a restaurant table with cane chairs, warm light behind them.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    },
+    {
+      "id": "roll-10",
+      "file": "roll/roll-10.jpg",
+      "width": 2000,
+      "height": 1326,
+      "alt": "A large group in barong and formal wear, with name tags, poses in front of a seal-patterned backdrop between Philippine and US flags.",
+      "place": "[FILL: place]",
+      "year": "[FILL: year]",
+      "stock": "Kodak Gold",
+      "camera": "Kodak M38"
+    }
+  ]
+}

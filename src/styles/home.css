@@ -1,0 +1,247 @@
+/* =========================================================
+   Home: preloader, hero, fixed micro-UI, static frames
+   ========================================================= */
+
+.page-home {
+  --fg: var(--paper);
+  --bg: var(--ink);
+  /* the ANVI drawing's width; everything giant is sized from it */
+  --title-w: min(88vw, 118svh);
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+html.is-loading, html.is-loading body { overflow: hidden; }
+
+/* ---------- Preloader: film counter ---------- */
+.preloader { display: none; }
+.motion .preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--paper);
+  /* failsafe if the script never runs */
+  animation: preloader-failsafe 0s linear 4s forwards;
+}
+@keyframes preloader-failsafe { to { visibility: hidden; } }
+
+.preloader-mask { overflow: hidden; line-height: 0.86; padding: 0.04em 0; }
+.preloader-count {
+  display: block;
+  font-weight: var(--display-weight);
+  /* matches the cap height of the ANVI drawing it wipes into */
+  font-size: calc(var(--title-w) * 0.525);
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Fixed micro-UI (difference blend: legible on ink and on paper) ---------- */
+.ui { position: fixed; z-index: 40; color: #fff; mix-blend-mode: difference; margin: 0; }
+.ui-top {
+  inset: 0 0 auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem var(--gutter);
+  pointer-events: none;
+}
+.ui-top a { pointer-events: auto; }
+.ui-caption {
+  left: 50%;
+  bottom: 1.4rem;
+  transform: translateX(-50%);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.ui-caption-text { display: inline-block; transition: opacity 0.18s, transform 0.18s var(--ease-out); }
+.ui-caption-text.is-swapping { opacity: 0; transform: translateY(4px); }
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 5rem var(--gutter) 4.5rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+.hero-wordmark { margin: 0 0 clamp(1.25rem, 3.5svh, 2.5rem); font-size: clamp(10px, 0.9vw, 13px); }
+.hero-title { margin: 0; font-weight: inherit; line-height: 0; }
+.hero-svg { width: var(--title-w); height: auto; overflow: visible; }
+
+.hero-lines {
+  margin: clamp(1.75rem, 5svh, 3rem) 0 0;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  line-height: 1.75;
+}
+
+.chevron {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  margin-top: clamp(1.5rem, 4svh, 2.5rem);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  transition: transform 0.6s var(--ease-out);
+}
+.chevron svg { width: 1.4rem; height: 1.4rem; }
+.chevron:hover { transform: translateY(4px); }
+.chevron:focus-visible { outline-color: var(--paper); outline-offset: 4px; }
+
+.hero-skip { margin-top: 1.5rem; opacity: 0.7; font-size: 10.5px; }
+.hero-skip:hover, .hero-skip:focus-visible { opacity: 1; }
+
+/* ---------- Frames (static mode: one after another) ---------- */
+.stack-now { display: none; }
+
+.frame {
+  --fg: var(--ink);
+  --bg: var(--paper);
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: clamp(1.5rem, 4svh, 3rem);
+  padding: 6rem var(--gutter);
+  border-top: var(--hair-w) solid var(--ink);
+  text-align: center;
+}
+.frame-stage { display: grid; justify-items: center; }
+.frame-numeral {
+  margin: 0;
+  font-weight: var(--display-weight);
+  font-size: var(--display-size);
+  line-height: 0.8;
+  letter-spacing: var(--display-track);
+}
+.frame-value {
+  margin: 1.1rem 0 0;
+  font-size: var(--value-size);
+  letter-spacing: var(--value-track);
+}
+.frame-copy { width: min(100%, 34rem); display: grid; justify-items: center; gap: 1.1rem; }
+.frame-h {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.frame-stage-name { font-weight: 400; }
+.frame-voice {
+  margin: 0;
+  max-width: 30ch;
+  font-size: clamp(1.15rem, 1.6vw, 1.45rem);
+  font-weight: 350;
+  line-height: 1.35;
+}
+.frame-facts {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.45;
+  border-top: var(--hair-w) solid var(--ink);
+}
+.frame-facts li { padding: 0.6rem 0; border-bottom: var(--hair-w) solid var(--ink); }
+
+.frame-epilogue { background: var(--ink); color: var(--paper); border-top: 0; }
+.frame-epilogue .frame-copy { gap: 1.6rem; }
+.frame-next {
+  margin: 0;
+  max-width: 16ch;
+  font-weight: var(--display-weight);
+  font-size: clamp(2.4rem, 6vw, 5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+.frame-contact {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem 2rem;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.frame-contact a { text-decoration: none; border-bottom: var(--hair-w) solid currentColor; }
+.frame-cta { display: inline-block; margin-top: 2rem; text-decoration: none; }
+.pill-invert { --fg: var(--paper); --bg: var(--ink); text-decoration: none; }
+
+/* ---------- The receding stack (motion) ---------- */
+.stack.is-stacked { position: relative; background: var(--stage); }
+.is-stacked .stack-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+  background: var(--stage);
+  perspective: 1600px;
+  perspective-origin: 50% 40%;
+}
+.is-stacked .hero,
+.is-stacked .frame {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: clip;
+  border-top: 0;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+/* a sheet whose content runs past the screen starts at the top and pans */
+.is-stacked .frame { align-content: safe center; }
+.is-stacked .frame > * { translate: 0 calc(var(--pan, 0) * -1px); }
+/* the numeral trails the rising sheet a little: depth */
+.is-stacked .frame-stage { transform: translateY(calc(var(--rise, 0) * 14svh)); }
+
+.is-stacked .is-card {
+  box-shadow: 0 2.5vh 7vh rgb(0 0 0 / 0.22), 0 0.4vh 1.2vh rgb(0 0 0 / 0.12);
+  cursor: pointer;
+}
+.is-stacked .is-card * { pointer-events: none; }
+.is-stacked .is-card:not(.is-filed) { cursor: default; }
+/* only the sheet in front takes clicks; filed cells open their frame */
+.is-stacked :is(.hero, .frame):not(.is-current, .is-filed) { pointer-events: none; }
+
+.is-stacked .stack-now {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.5em;
+  border: var(--hair-w) dashed var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+}
+.is-stacked .stack-now-n { font-weight: var(--display-weight); font-size: clamp(2.2rem, 5vw, 5rem); line-height: 0.8; }
+.is-stacked .stack-now-label { font-size: min(10px, 2.1vw); font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; text-align: center; padding: 0 0.5em; }
+
+@media (max-width: 600px) {
+  .page-home { --title-w: 90vw; }
+  .ui-caption { bottom: 1rem; letter-spacing: 0.22em; }
+}

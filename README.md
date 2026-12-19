@@ -1,0 +1,27 @@
+# ANVI — Ten Frames
+
+Personal site and living CV of Angel Nicole V. Iniego: ten frames from a roll still being shot.
+
+- `/` the film: ten chapters, each a value and a stage of the CV, in a receding card stack
+- `/cv/` a classic, printable résumé from the same content
+- `/roll/` film photographs on a 35mm strip
+
+## Editing
+
+All words live in `content/cv.json`; the photographs in `content/roll.json`.
+Anything still starting with `[FILL` shows as a dashed placeholder and is listed in `TODO-CONTENT.md`.
+
+## Running it
+
+```bash
+npm install
+npm run dev      # local preview
+npm run build    # static site in dist/
+```
+
+Pushing to `main` builds and deploys to GitHub Pages.
+
+New film scans go in `content/roll/` (kept off GitHub) with an entry in `content/roll.json`;
+`npm run roll` publishes them to `public/roll/img/`, stripped of metadata.
+
+Built with Vite, TypeScript, GSAP, Lenis and Jost. Inspired by Bonhomme's *10 ans* and by Bruno Simon's work.

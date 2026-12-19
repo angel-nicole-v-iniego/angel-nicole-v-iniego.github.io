@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{name}} · CV</title>
+    <meta name="description" content="{{description}}" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  </head>
+  <body class="page-cv">
+    <a class="skip" href="#cv">Skip to résumé</a>
+    <nav class="cv-bar" aria-label="Site">
+      <a class="monogram" href="../" aria-label="ANVI, back to the film">ANVI</a>
+      <div class="cv-bar-actions">
+        <a class="label-link" href="../">The film</a>
+        <button class="pill" type="button" data-print>Download PDF</button>
+      </div>
+    </nav>
+    <main id="cv" class="cv">{{cv}}</main>
+    <script type="module" src="../src/pages/cv.ts"></script>
+  </body>
+</html>

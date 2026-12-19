@@ -1,0 +1,36 @@
+{
+  "widths": [
+    640,
+    1280,
+    2000
+  ],
+  "photos": {
+    "roll-01": {
+      "placeholder": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoYABAAPtFWpEuoJKOhsAgBABoJZACdEf/i1/2+jLeBe+O+f2BjlgAA/si8Miec56OsXSR6+vXoS9TqZ5H8M5vWbUhFiy2fiJYacG8FybJSiXPK1EOfPFca0WWDfzFCLgHjMeoz+N8wXgA4MqB+QaD9nY4t5GxqnoGcwhtzTotKFcs/TebdtaTUKM4okYjfh0yg0lBVufrsduyn808R2H0ZCFIMWQv5wkwbGAAA"
+    },
+    "roll-02": {
+      "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoYABAAPtFWpUwoJKOiMAgBABoJYgCdMoADg/2Fpd93HMFnhs2hZSAAzj8bkBV0Zc+aqqfr44SheTEwJeNLJRuWz0cR0JdGxyHOgoVLESyNBVyoB1L7v8fRBa4PZeo0+Jy+Ve7xL1EYzmGuynH4zF344g3bbVcBcNAAAA=="
+    },
+    "roll-03": {
+      "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoYABAAPtFUpEuoJKOhsAgBABoJQAALfVbbFA7oifLsAAD+69q5g6KxUrGdIb1pYTu9RPIQw7F4KxSrqFeuXRdrRpKF/6D4uZGYQdYxxCwh1rP5cwwBF1HxgAA="
+    },
+    "roll-05": {
+      "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoYABAAPtFWo0uoJKMhsAgBABoJQBOmUAnABM7NBmnBnrEnIAD+6Tcafa3WkJJlp4sEbOdVanZym6BqCb07Jd6cOTN/+3iInclP/uZgbGaihikh28OE54aZ+vQ79DgY24dX2Cfv/KB17OOgXJyVdDybadLuYYvmHoYqVt5rkRo/vqQkXzRnm7XQl7wPxp02gAA="
+    },
+    "roll-06": {
+      "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADwBACdASoYABAAPtFUo0uoJKMhsAgBABoJQBOmUAXoJnwYBYJWUI++U39C+7vOigAA/u6Tz+0+QihBsiHBpvjLgJYbbMl/dBd0sZW3LgsxuIhMaytm+HdxngYEp4RIaZkYzlDssAz6zcHkd3upZ5DCZb4nWUnYDQUzGNeS9u+qaI87Wx+3NaPeR7iK14RGKwJsVbDvarygTX8PId0oMv1WbsP9UAAA"
+    },
+    "roll-07": {
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoYABAAPtFWo0uoJKMhsAgBABoJYwC06Yv+1UmF2KMf9HqqSjYYAP7kVlkQF3PnV2aUmf4jRgMUqH4ed/3EQGjBz/OAFo3g1g3PuYG3jVoNSti/3JaJ/dZkYs/A/OfREjhPLsHTEu/7jhPw68B20YjhpmNJVpsmIT2e6zcrKXV/1k7IAAA="
+    },
+    "roll-08": {
+      "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYABAAPtFUo0uoJKMhsAgBABoJQBWABDvyYgi5f7RJzGAAAP7ixBlwoeUWXYuXbxvCqV4s1BYTNYdGCBMnpRNowiFz1bVhvcjZydXOP6qVXplf+Gm5FHchQ6A46chaBzEgwAAA"
+    },
+    "roll-09": {
+      "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYABAAPtFUo0uoJKMhsAgBABoJYwCdMoADTkFk/rw+tQAA/tjkFP+EcN0lhQJKpxMtij6L6c3hTxo4eOqIjVu5JNse1Fn9u4mTI1pke6f/xlsYFrb9SSwAAAA="
+    },
+    "roll-10": {
+      "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYABAAPtFWpEuoJKOhsAgBABoJQBbZAkaeLUkjV/zjRyF8gAD+3GAxYT8Hz7lVq/uJ1DEygiK4h7HW9tzZC7y1Y3tNmCH3gky9uNfIYPGpy38lofLDjP91aSaPtqxuOcM8Kt+CWFivXICArAA="
+    }
+  }
+}

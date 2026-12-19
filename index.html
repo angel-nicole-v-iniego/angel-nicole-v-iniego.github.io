@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      // Motion is opt-out: no JS or reduced motion → the static page, fully readable.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('motion', 'is-loading');
+        // failsafe: never trap the page behind the preloader if the script fails
+        setTimeout(function () { document.documentElement.classList.remove('is-loading'); }, 4000);
+      }
+    </script>
+  </head>
+  <body class="page-home">
+    <a class="skip" href="./cv/">Skip the film → read the CV</a>
+
+    <!-- Preloader: a film counter. Injected visibility only with .motion. -->
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader-mask"><span class="preloader-count">00</span></div>
+    </div>
+
+    <!-- Fixed micro-UI -->
+    <header class="ui ui-top">
+      <a class="monogram" href="#top" aria-label="ANVI, back to the top">ANVI</a>
+      <nav aria-label="Site"><a class="label-link" href="./cv/">CV</a></nav>
+    </header>
+    <p class="ui ui-caption" aria-hidden="true"><span class="ui-caption-text">Scroll to discover</span></p>
+
+    <main>
+      <!-- The stack: with motion, a pinned stage where each frame recedes into a contact sheet.
+           Without motion, just these sections in order. -->
+      <div class="stack">
+        <div class="stack-stage">
+      <section class="hero" id="top" aria-labelledby="hero-h">
+        <p class="wordmark hero-wordmark">{{name}}</p>
+        <h1 id="hero-h" class="hero-title">
+          <span class="visually-hidden">ANVI: {{name}}</span>
+          {{hero}}
+        </h1>
+        <p class="hero-lines">Scroll to advance the film<br />ten frames from a roll<br />still being shot.</p>
+        <a class="chevron" href="#frame-01" aria-label="Advance to Frame 01">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5 12 15.5 18 9.5" fill="none" stroke="currentColor" stroke-width="1.2" /></svg>
+        </a>
+        <a class="hero-skip label-link" href="./cv/">Skip the film → read the CV</a>
+      </section>
+      {{frames}}
+          <a class="stack-now" href="#frame-11" tabindex="-1" aria-hidden="true">
+            <span class="stack-now-n">11</span><span class="stack-now-label">Now · still being shot</span>
+          </a>
+        </div>
+      </div>
+      {{epilogue}}
+    </main>
+
+    <script type="module" src="./src/pages/home.ts"></script>
+  </body>
+</html>

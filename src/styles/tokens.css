@@ -1,0 +1,146 @@
+@import '@fontsource-variable/jost';
+
+/* ---------- Tokens ---------- */
+:root {
+  --ink: #000;
+  --paper: #fff;
+  --stage: #a8a8a8;
+  --hair-w: 1px;
+
+  --font: 'Jost Variable', 'Futura PT', Futura, 'Century Gothic', system-ui, sans-serif;
+
+  /* Display: thin geometric, giant */
+  --display-size: clamp(10rem, 28vw, 32rem);
+  --display-weight: 200;
+  --display-track: -0.02em;
+
+  /* Labels / wordmark: bold, tracked caps */
+  --label-size: 12px;
+  --label-weight: 650;
+  --label-track: 0.4em;
+
+  /* Body */
+  --body-size: clamp(15px, 0.35vw + 14px, 17px);
+  --body-lh: 1.55;
+  --measure: 52ch;
+
+  /* Value word: deliberately tiny */
+  --value-size: 12px;
+  --value-track: 0.08em;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* expo.out */
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --fg: var(--ink);
+  --bg: var(--paper);
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: var(--body-size);
+  line-height: var(--body-lh);
+  font-weight: 400;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: 'tnum' 0;
+}
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- Shared atoms ---------- */
+.wordmark,
+.label {
+  font-size: var(--label-size);
+  font-weight: var(--label-weight);
+  letter-spacing: var(--label-track);
+  text-transform: uppercase;
+  /* tracking adds space after the last glyph; pull it back so centred labels stay centred */
+  margin-right: calc(-1 * var(--label-track));
+}
+
+.monogram {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  text-decoration: none;
+}
+
+.label-link {
+  font-size: var(--label-size);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.5s var(--ease-out);
+}
+.label-link:hover { background-size: 100% 1px; }
+
+.pill {
+  font: inherit;
+  font-size: var(--label-size);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--fg);
+  border: var(--hair-w) solid var(--fg);
+  border-radius: 999px;
+  padding: 0.75em 1.4em;
+  cursor: pointer;
+  transition: background 0.3s var(--ease-out), color 0.3s var(--ease-out);
+}
+.pill:hover { background: var(--bg); color: var(--fg); }
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+.skip:focus { top: 1rem; }
+
+/* Unfilled content: impossible to miss, never printed silently */
+mark.fill {
+  background: none;
+  color: inherit;
+  font-style: italic;
+  outline: 1px dashed currentColor;
+  outline-offset: 2px;
+  padding: 0 0.3em;
+  opacity: 0.6;
+}
+mark.fill::before { content: '+ '; font-style: normal; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

@@ -1,0 +1,234 @@
+/* =========================================================
+   /cv: classic mode. Typographic, black on white, printable.
+   ========================================================= */
+
+.page-cv { --gutter: clamp(1.25rem, 4vw, 3.5rem); --label-col: 14rem; }
+
+/* ---------- Top bar ---------- */
+.cv-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem var(--gutter);
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: var(--hair-w) solid transparent;
+  transition: border-color 0.4s var(--ease-out);
+}
+.cv-bar.is-scrolled { border-bottom-color: var(--ink); }
+.cv-bar-actions { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.25rem); }
+
+/* ---------- Document ---------- */
+.cv {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 6rem;
+}
+
+/* Header */
+.cv-head {
+  padding: clamp(4rem, 12vh, 9rem) 0 clamp(3rem, 8vh, 5rem);
+  border-bottom: var(--hair-w) solid var(--ink);
+}
+.cv-head .wordmark { margin: 0 0 2.25rem; }
+.cv-name {
+  margin: 0;
+  font-weight: 200;
+  font-size: clamp(2.6rem, 7.2vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+.cv-headline {
+  margin: 1.75rem 0 0;
+  max-width: 60ch;
+  font-size: 1.05em;
+  font-weight: 400;
+}
+.cv-contact {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 2.25rem;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  font-size: 0.92em;
+}
+.cv-contact a { text-decoration: none; border-bottom: var(--hair-w) solid currentColor; padding-bottom: 1px; }
+.cv-contact-label {
+  font-size: 10.5px;
+  font-weight: 650;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-right: 0.35em;
+}
+
+/* Sections: label column + body column, divided by hairlines */
+.cv-sec {
+  display: grid;
+  grid-template-columns: var(--label-col) minmax(0, 1fr);
+  gap: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  padding: clamp(2.25rem, 5vh, 3.5rem) 0;
+  border-bottom: var(--hair-w) solid var(--ink);
+}
+.cv-sec h2 {
+  margin: 0;
+  font-size: var(--label-size);
+  font-weight: var(--label-weight);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  position: sticky;
+  top: 5rem;
+  align-self: start;
+}
+.cv-sec-n {
+  display: block;
+  font-weight: 300;
+  font-size: 2.6rem;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin-bottom: 0.9rem;
+}
+.cv-sec-body { display: grid; gap: 2.1rem; }
+.cv-sec.is-compact .cv-sec-body { gap: 1rem; }
+
+.cv-profile { margin: 0; max-width: 62ch; font-size: 1.15em; line-height: 1.5; font-weight: 350; }
+.cv-interests { margin: 0; max-width: 70ch; }
+
+/* Entries */
+.cv-entry { max-width: 68ch; }
+.cv-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 2rem;
+  flex-wrap: wrap;
+}
+.cv-entry h3 {
+  margin: 0;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.4;
+  flex: 1 1 26rem;
+}
+.cv-role { font-weight: 600; }
+.cv-role + .cv-org::before { content: ', '; font-weight: 600; }
+.cv-dates {
+  margin: 0;
+  font-size: 0.86em;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.cv-meta { margin: 0.15rem 0 0; font-size: 0.9em; opacity: 0.72; }
+.cv-bullets { margin: 0.7rem 0 0; padding: 0; list-style: none; }
+.cv-bullets li {
+  position: relative;
+  padding-left: 1.4em;
+  margin-top: 0.35rem;
+}
+.cv-bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 0.7em;
+  border-top: var(--hair-w) solid currentColor;
+}
+.cv-links { display: flex; gap: 1.4rem; margin: 0.7rem 0 0; }
+.cv-links a {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: var(--hair-w) solid currentColor;
+}
+
+/* Compact entries (single line each) */
+.is-compact .cv-meta { display: inline; margin-left: 0; }
+
+/* Skills */
+.cv-skills { margin: 0; display: grid; gap: 0.9rem; max-width: 72ch; }
+.cv-skills div { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; }
+.cv-skills dt {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding-top: 0.25em;
+}
+.cv-skills dd { margin: 0; }
+
+.cv-foot {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 2rem;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.cv-foot p { margin: 0; }
+.cv-foot a { text-decoration: none; }
+
+/* ---------- Narrow screens ---------- */
+@media screen and (max-width: 760px) {
+  .page-cv { --label-col: 1fr; }
+  .cv-sec { grid-template-columns: 1fr; }
+  .cv-sec h2 { position: static; display: flex; align-items: baseline; gap: 0.9rem; }
+  .cv-sec-n { display: inline; font-size: 1.5rem; margin: 0; }
+  .cv-skills div { grid-template-columns: 1fr; gap: 0.2rem; }
+  .cv-bar .label-link { display: none; }
+}
+
+/* ---------- Print: clean one-to-two page A4 / Letter ---------- */
+@page { margin: 13mm 14mm; }
+
+@media print {
+  .page-cv { --label-col: 30mm; }
+  html, body { background: #fff; }
+  body { font-size: 9.2pt; line-height: 1.38; }
+  .cv-bar, .skip, .screen-only { display: none !important; }
+  .cv { max-width: none; padding: 0; }
+
+  .cv-head { padding: 0 0 4mm; }
+  .cv-head .wordmark { display: none; }
+  .cv-name { font-size: 24pt; font-weight: 300; letter-spacing: -0.01em; }
+  .cv-headline { margin-top: 2mm; font-size: 9.5pt; }
+  .cv-contact { margin-top: 2.5mm; gap: 1mm 6mm; font-size: 8.8pt; }
+  .cv-contact a { border: 0; text-decoration: none; }
+
+  /* On paper, headings sit above full-width entries: classic résumé rhythm, fewer pages */
+  .cv-sec { grid-template-columns: 1fr; gap: 1.6mm; padding: 3mm 0; border-bottom-width: 0.5pt; }
+  .cv-sec h2 { position: static; display: flex; align-items: baseline; gap: 2.5mm; font-size: 7.5pt; letter-spacing: 0.22em; }
+  .cv-sec-n { display: inline; font-size: 13pt; margin: 0; }
+  .cv-sec-body { gap: 2.4mm; }
+  .cv-sec.is-compact .cv-sec-body { gap: 0.6mm; }
+  .cv-profile { font-size: 9.6pt; max-width: none; }
+  .cv-entry, .cv-interests, .cv-skills { max-width: none; }
+  .cv-entry { break-inside: avoid; }
+  .cv-dates { font-size: 8.4pt; }
+  .cv-meta { font-size: 8.6pt; opacity: 0.8; }
+  .cv-bullets { margin-top: 0.8mm; }
+  .cv-bullets li { margin-top: 0.3mm; }
+  .cv-links { margin-top: 0.6mm; gap: 4mm; }
+  .cv-links a { font-size: 6.8pt; border: 0; text-decoration: underline; text-underline-offset: 1.5pt; }
+  .cv-links a span { display: none; }
+  .cv-skills { gap: 0.8mm; }
+  .cv-skills div { grid-template-columns: 30mm 1fr; }
+  .cv-skills dt { font-size: 6.8pt; }
+  .cv-foot { padding-top: 2mm; font-size: 6.5pt; }
+
+  /* Placeholders should never reach a recruiter */
+  mark.fill { display: none; }
+  .cv-role:has(> mark.fill:only-child),
+  .cv-contact li:has(mark.fill),
+  .cv-org:has(> mark.fill:only-child) { display: none; }
+  .cv-role:has(> mark.fill:only-child) + .cv-org::before { content: none; }
+  li:has(> mark.fill:only-child) { display: none; }
+}

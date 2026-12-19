@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Original film scans: kept on your computer only. The published, blurred,
+# metadata-free copies in public/roll/img/ are what go on GitHub.
+content/roll/*.jpg
+content/roll/*.jpeg
+content/roll/*.png
+content/roll/*.tif

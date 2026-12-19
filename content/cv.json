@@ -1,0 +1,690 @@
+{
+  "_readme": "All site content lives here. Edit freely; no code changes needed. Inline markup: **bold**, *italic*. Any text starting with [FILL is shown as a visible placeholder and listed in TODO-CONTENT.md. Entries with \"cv\": false appear only in the film, not on /cv.",
+  "meta": {
+    "title": "ANVI — Ten Frames",
+    "description": "Angel Nicole V. Iniego: Applied Physics at UP Diliman, complex-systems research, AI safety and governance in the Philippines, teaching, building and film photography.",
+    "updated": "December 2026"
+  },
+  "identity": {
+    "name": "Angel Nicole V. Iniego",
+    "monogram": "ANVI",
+    "headline": "BS Applied Physics (junior) · National Institute of Physics, University of the Philippines Diliman",
+    "location": "Quezon City, Philippines"
+  },
+  "contact": {
+    "email": "aviniego@up.edu.ph",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "handle": "anviniego",
+        "url": "https://www.linkedin.com/in/anviniego/"
+      },
+      {
+        "label": "GitHub",
+        "handle": "angel-nicole-v-iniego",
+        "url": "https://github.com/angel-nicole-v-iniego"
+      },
+      {
+        "label": "Web",
+        "handle": "angeliniego.online",
+        "url": "https://angeliniego.online/"
+      }
+    ],
+    "cvPdf": ""
+  },
+  "profile": "**Applied Physics student** and **Director of Operations of Safe AI Philippines**. I study complex systems at the National Institute of Physics and work on how AI safety and governance apply to the Global South and to non-frontier AI contexts.",
+  "interests": "AI safety and governance in Global South and non-frontier AI contexts; complex systems and nonlinear dynamics; computational physics; responsible AI in education.",
+  "sections": [
+    {
+      "id": "education",
+      "title": "Education",
+      "entries": [
+        {
+          "id": "edu-up",
+          "role": "BS Applied Physics",
+          "org": "University of the Philippines Diliman",
+          "meta": "National Institute of Physics, College of Science · GWA 1.83 (1.00 = highest)",
+          "place": "Quezon City, PH",
+          "dates": "Aug 2024 – Present",
+          "bullets": [
+            "Coursework: Theoretical Mechanics, Complex Variables & PDEs, Modern & Quantum Physics, Electrodynamics, Computational Physics, Physical Electronics, Differential Equations, Linear Algebra; *audited* Theory of Interest.",
+            "Computational physics in Python: eigenvalue problems by finite differences, root-finding methods.",
+            "**DOST Merit Scholar**."
+          ]
+        },
+        {
+          "id": "edu-pshs",
+          "role": "STEM Scholar · Highest Honors",
+          "org": "Philippine Science High School – Cagayan Valley Campus",
+          "meta": "GWA 1.11 (1.00 = highest) · Batch rank **2 of 88**",
+          "place": "Bayombong, PH",
+          "dates": "Aug 2018 – Jun 2024",
+          "bullets": [
+            "**Excellence Awards** (top 1 of 88) in Physics, Computer Science, Research and Social Science."
+          ]
+        },
+        {
+          "id": "edu-elem",
+          "cv": false,
+          "role": "Elementary school",
+          "org": "Cauayan City School of Excellence Inc.",
+          "place": "Cauayan City, PH",
+          "dates": "2010 – 2018",
+          "bullets": [
+            "Silver Medal, Metrobank MTAP Math Challenge (2014); Bronze Medal (2017).",
+            "1st Place, Press Conference, Copy Reading and Headline Writing (2017–2018); Distinction Award, Editorial and Feature Writing (2018)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research",
+      "entries": [
+        {
+          "id": "res-cst",
+          "role": "Undergraduate Researcher, Complex Systems Team",
+          "org": "National Institute of Physics, UP Diliman",
+          "meta": "Adviser: Dr. May T. Lim",
+          "place": "Quezon City, PH",
+          "dates": "Aug 2026 – Present",
+          "bullets": [
+            "Investigating traffic-flow dynamics through quantitative visualization and image-processing techniques.",
+            "Building a rigorous foundation in nonlinear dynamics and chaos (Strogatz), distilling each topic into written technical syntheses."
+          ]
+        },
+        {
+          "id": "res-rsi",
+          "role": "Research Intern, Research Science Institute (RSI)",
+          "org": "Massachusetts Institute of Technology",
+          "meta": "Mentors: Prof. Hal Abelson, David Y.J. Kim, Jeffrey Schiller",
+          "place": "Cambridge, MA",
+          "dates": "Jun – Aug 2023",
+          "bullets": [
+            "**Built AltruBot**, a block-based MIT App Inventor app that uses ChatGPT to generate personalized college-essay outlines, advancing generative-AI education for novice programmers.",
+            "Designed the app around **responsible-AI principles**, building in fairness and privacy protection from the start.",
+            "Work featured by the MIT App Inventor Foundation and across its official social media channels."
+          ],
+          "links": [
+            {
+              "label": "Article",
+              "url": "https://www.appinventorfoundation.org/news/angel-iniego"
+            },
+            {
+              "label": "Post",
+              "url": "https://www.linkedin.com/posts/mit-app-inventor_mitappinventor-chatgpt-ai-activity-7095459503189458944-dKuY"
+            }
+          ]
+        },
+        {
+          "id": "res-filipino",
+          "role": "AI vs. Student Writing in Filipino",
+          "org": "Independent research",
+          "place": "PSHS-CVC",
+          "dates": "2023 – 2024",
+          "bullets": [
+            "Compared 117 essays by PSHS-CVC grade 9 students with ten rounds of LLM-generated essays on grammar and rhetoric, structure, analysis and integrity.",
+            "Mann-Whitney U test found **no significant difference in overall scores** (p = 0.197), even though the model wrote in Filipino, a lower-resource language for LLMs.",
+            "Qualitative analysis showed students gave stronger evidence and more personal experience; the paper argues for better ways to detect AI-written work in assessment."
+          ],
+          "meta": "Paper submitted to NeurIPS 2024: *Analyzing the Impact of Generative AI on Filipino Essay Assessment and Academic Integrity*"
+        },
+        {
+          "id": "res-eng",
+          "role": "Applied Engineering & Computing Research",
+          "org": "PSHS-CVC Research Program",
+          "place": "Cauayan City, PH",
+          "dates": "2020 – 2024",
+          "bullets": [
+            "**SmartAgri Hub** (2021–2024): low-code farmer-certification app; **Champion**, Shell NXplorers Challenge 2021.",
+            "**IntelliOutlet** (2021–2022): IoT edge-computing smart power outlet with a chatbot web-app interface; **copyrighted**.",
+            "**RFID-Based Computer Log System** (2020–2021): embedded system for laboratory access logging; **copyrighted**, and the prototype behind award-winning EASynch and Syncode."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aisafety",
+      "title": "AI Safety & Governance",
+      "entries": [
+        {
+          "id": "saiph",
+          "role": "Director of Operations",
+          "org": "Safe AI Philippines *(formerly AI Safety Diliman)*",
+          "meta": "AI safety and governance non-profit",
+          "place": "Philippines",
+          "dates": "Dec 2025 – Present",
+          "bullets": [
+            "**Programs:** Spearheaded end-to-end strategy, applicant review and marketing for the inaugural **AI Governance Accelerator** (Cohort 1, Feb – May 2026); facilitated and emceed its sessions and organized its Demo Day, covered by the *Manila Bulletin*. Launched Cohort 2 and the SAIPH volunteer programme.",
+            "**Policy:** Represented Safe AI Philippines in the congressional technical working group on the proposed *Artificial Intelligence Development and Regulation Act*, advocating for AI safety provisions (2026).",
+            "**Local government:** Liaised with Cauayan City LGU officials on safeguarding the AI tools in its systems, launching local AI safety collaborations (Dec 2025).",
+            "**Curriculum:** Designing the **Recursive Self-Improvement (RSI) Policython**, an 8-hour pilot for a Southeast Asian technical AI-governance course.",
+            "**Community:** Co-organizes *KapAIhan*, the AI Governance Kapihan Series of public AI talks, from guest relations to event logistics.",
+            "**Field-building:** Take part in working sessions with PauseAI Global on growing the AI safety movement among Filipino organizers.",
+            "**Operations:** Lead the volunteer team across communications and digital projects: a website revamp, expansion to Instagram and TikTok, a standard publication workflow, and an AI assistant for the organization.",
+            "**Fundraising:** Coordinate the core and fundraising teams in preparing investor pitches to sustain the organization."
+          ],
+          "links": [
+            {
+              "label": "Facebook",
+              "url": "https://www.facebook.com/safeaiphilippines/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teaching",
+      "title": "Teaching & Service",
+      "entries": [
+        {
+          "id": "teach-dost",
+          "role": "Reviewer",
+          "org": "DOST-SEI Undergraduate Scholarship Exam Review",
+          "meta": "Review sessions, including Mechanical Reasoning",
+          "dates": "2026"
+        },
+        {
+          "id": "teach-acet",
+          "role": "Private Tutor",
+          "org": "Ateneo College Entrance Test (ACET)",
+          "dates": "2026"
+        },
+        {
+          "id": "teach-ipho",
+          "role": "Physics Olympiad Training Coordinator",
+          "org": "PSHS-CVC",
+          "meta": "Ran review and problem-solving sessions, wrote problems and answer keys, taught LaTeX, and ran a mock Olympiad",
+          "dates": "Dec 2022 – Aug 2024"
+        },
+        {
+          "id": "teach-andro",
+          "role": "Fundraising Manager",
+          "org": "Andronation",
+          "meta": "Raised PHP 20,000 for grocery packs for the school’s utility and security staff",
+          "dates": "Nov 2023 – Mar 2024"
+        },
+        {
+          "id": "teach-volunteer",
+          "role": "Volunteer Teacher",
+          "org": "π-oneers & Cauayan City Stand-Alone SHS",
+          "meta": "Chemistry and Biology",
+          "dates": "2020 – 2021"
+        },
+        {
+          "id": "teach-puno",
+          "role": "Social Action Organizer",
+          "org": "Project pUNO",
+          "meta": "Tree-planting and seedling distribution promoting urban gardening in Cauayan City",
+          "dates": "2021"
+        }
+      ]
+    },
+    {
+      "id": "building",
+      "title": "Building",
+      "entries": [
+        {
+          "id": "build-router",
+          "role": "AI model-router plug-in",
+          "org": "Independent project",
+          "meta": "In development",
+          "dates": "2026 – Present",
+          "bullets": [
+            "Building a lightweight plug-in that picks the right model and effort level for each prompt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership",
+      "entries": [
+        {
+          "id": "lead-mun",
+          "role": "Secretary-General",
+          "org": "PSHS-CVC Model United Nations",
+          "meta": "Founding Member (2022) → Deputy Secretary-General (Nov 2022 – Aug 2023) → Secretary-General",
+          "place": "Bayombong, PH",
+          "dates": "Aug 2023 – Jun 2024",
+          "bullets": [
+            "**Raised delegate preparedness by 75%** by designing and running school-wide trainings and in-house conferences.",
+            "Represented the campus in founding the system-wide PSHS MUN organization; served as dais and delegate at local and international conferences."
+          ]
+        },
+        {
+          "id": "lead-nxp",
+          "role": "Project Manager, Linkage Liaison & Peer Mentor",
+          "org": "NXplorers Hybrid Workshop",
+          "meta": "Shell NXplorers × PSHS-CVC × City Government of Cauayan",
+          "place": "Cauayan City, PH",
+          "dates": "Oct 2022",
+          "bullets": [
+            "**Directed a hybrid workshop that trained 106 research teachers and students from 18 senior high schools** (90% coverage) to tackle food–water–energy nexus problems.",
+            "Brokered a triple-helix partnership among a non-profit, academe and government; co-facilitated Scenario Planning and critiqued elevator pitches."
+          ]
+        },
+        {
+          "id": "lead-tas",
+          "role": "Chief Executive Officer",
+          "org": "The Altruistic Scholar",
+          "meta": "Student-led non-profit",
+          "place": "Remote",
+          "dates": "Dec 2022 – Aug 2024",
+          "bullets": [
+            "Led a non-profit widening access to college-application and personal-branding guidance for students.",
+            "Organized *Greater Heights, Better Sights*, drawing **55+ registrants from 3+ countries**."
+          ],
+          "links": [
+            {
+              "label": "Facebook",
+              "url": "https://www.facebook.com/thealtruisticscholar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honors",
+      "title": "Honors & Awards",
+      "entries": [
+        {
+          "id": "hon-nyas",
+          "role": "Challenge Winner",
+          "org": "The Junior Academy, New York Academy of Sciences",
+          "dates": "2022",
+          "bullets": [
+            "Multinational team's solution on the Flexible Use of Electricity **won over 150+ entries worldwide**; mentored incoming members and featured in NYAS recruitment."
+          ],
+          "links": [
+            {
+              "label": "Article",
+              "url": "https://www.nyas.org/news-articles/academy-news/power-on/"
+            },
+            {
+              "label": "Post",
+              "url": "https://www.instagram.com/p/Cfb1prZMZRM"
+            }
+          ]
+        },
+        {
+          "id": "hon-yic",
+          "role": "Inaugural Winner, Entrepreneurs Edition",
+          "org": "Malaysia Young Inventors Challenge",
+          "dates": "2022",
+          "bullets": [
+            "Pitched *Syncode*, successor to *EASynch* (Gold Award, YIC Special Edition 2021)."
+          ],
+          "links": [
+            {
+              "label": "News",
+              "url": "https://www.facebook.com/929bnfmcauayan/photos/a.1278999138866389/4013727045393571/"
+            }
+          ]
+        },
+        {
+          "id": "hon-shell",
+          "role": "Champion (2021) & Merit Award (2023)",
+          "org": "Shell NXplorers Challenge, as Team Captain",
+          "dates": "2021, 2023",
+          "bullets": [
+            "Smart AgriHub (Agriculture 4.0) and IntelliOutlet; covered by national media and Shell."
+          ],
+          "links": [
+            {
+              "label": "News",
+              "url": "https://manilastandard.net/pop-life/314026763"
+            },
+            {
+              "label": "Pitch",
+              "url": "https://youtu.be/nmHAoI6pCmA"
+            }
+          ]
+        },
+        {
+          "id": "hon-tokc",
+          "role": "Ten Outstanding Kabataang Cauayeños – Young SDG Heroes",
+          "org": "Cauayan City",
+          "dates": "May 2022",
+          "bullets": [
+            "Recognized among the city's 10 most impactful youth advancing the SDGs; **youngest awardee in the award's history**."
+          ]
+        },
+        {
+          "id": "hon-glp",
+          "role": "Gawad Lingkod Pisay (two-time awardee)",
+          "org": "PSHS System",
+          "dates": "2019, 2021",
+          "bullets": [
+            "Premier leadership award for PSHS student leaders; **youngest recipient in PSHS-CVC history**."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitions",
+      "title": "Competitions",
+      "entries": [
+        {
+          "id": "comp-iaac",
+          "role": "Bronze Medal (two-time)",
+          "org": "International Astronomy and Astrophysics Competition",
+          "dates": "2022, 2023"
+        },
+        {
+          "id": "comp-istec",
+          "role": "Bronze Medal",
+          "org": "4th International Science, Technology and Engineering Competition",
+          "place": "Bali, ID",
+          "dates": "2023"
+        },
+        {
+          "id": "comp-bnr",
+          "role": "Best Teamwork (two-time)",
+          "org": "Belt and Road Teenager Maker Camp",
+          "dates": "2020, 2022"
+        },
+        {
+          "id": "comp-liknayan",
+          "role": "Bronze Award",
+          "org": "LIKNAYAN 2024 Physics Olympiad, UP Los Baños",
+          "dates": "Apr 2024"
+        },
+        {
+          "id": "comp-popo",
+          "role": "Silver Medal",
+          "org": "Philippine Online Physics Olympiad",
+          "dates": "2022"
+        },
+        {
+          "id": "comp-usc",
+          "role": "Bronze Award",
+          "org": "Universal Mind Breaker Physics Quiz Bowl, University of San Carlos",
+          "dates": "2022"
+        }
+      ]
+    },
+    {
+      "id": "grants",
+      "title": "Scholarships & Grants",
+      "entries": [
+        {
+          "id": "gr-mehta",
+          "role": "Mehta Fellow",
+          "org": "Mehta Scholar Program",
+          "meta": "Awarded for selection as an RSI student",
+          "dates": "Jun 2023"
+        },
+        {
+          "id": "gr-shell",
+          "role": "Shell Unleashed Grant",
+          "org": "Shell",
+          "meta": "To develop and deploy The Smart AgriHub in Cauayan City",
+          "dates": "Feb 2023"
+        },
+        {
+          "id": "gr-manu",
+          "role": "Development Grant",
+          "org": "Cauayan City Local Government Unit",
+          "meta": "To prototype the winning pitch *MANU: Grab for Tricycles*",
+          "dates": "Sep 2022"
+        },
+        {
+          "id": "gr-sunway",
+          "role": "Sunway College Bursary",
+          "org": "Sunway College",
+          "meta": "Awarded with the Gold Award at the Young Inventors Challenge",
+          "dates": "Nov 2021"
+        }
+      ]
+    },
+    {
+      "id": "ip",
+      "title": "Intellectual Property",
+      "entries": [
+        {
+          "id": "ip-intellioutlet",
+          "role": "Copyright",
+          "org": "*IntelliOutlet: Smart Power Outlet with ChatBot WebApp Interface* (Abstract)",
+          "meta": "Certificate No. 2023-01484-A-TCCR",
+          "dates": "Apr 2023",
+          "links": [
+            {
+              "label": "Abstract",
+              "url": "https://drive.google.com/file/d/1CRBYI1hz0Zx6etRLmibIyqzwqn-xBAI4/view?usp=sharing"
+            },
+            {
+              "label": "Certificate",
+              "url": "https://drive.google.com/file/d/1QCuN7ubdEQQCUNl0rjQMBGu0Oo4_kUOs/view?usp=sharing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trainings",
+      "title": "Trainings & Conferences",
+      "entries": [
+        {
+          "id": "tr-bluedot",
+          "role": "Technical AI Safety Course",
+          "org": "BlueDot Impact",
+          "meta": "Completed all modules and 5/5 live sessions",
+          "dates": "Dec 2025"
+        },
+        {
+          "id": "tr-eagx",
+          "role": "Delegate",
+          "org": "EAGxSingapore",
+          "meta": "Selected to connect global AI safety efforts with Philippine initiatives; ran session logistics and room operations for AI safety and governance panels (2025)",
+          "dates": "2025, 2026"
+        },
+        {
+          "id": "tr-mun",
+          "role": "Delegate",
+          "org": "MUN Dais Training",
+          "place": "Iloilo City, PH",
+          "dates": "Jun 2022",
+          "meta": "Parliamentary procedure, moderating debate and running committee"
+        },
+        {
+          "id": "tr-nxp",
+          "role": "Graduate",
+          "org": "Shell NXplorers Innovation Workshop",
+          "dates": "Apr 2021"
+        },
+        {
+          "id": "tr-weec",
+          "role": "Philippine Delegate & Research Presenter",
+          "org": "World Environmental Education Congress",
+          "place": "Bangkok, TH",
+          "dates": "Nov 2019",
+          "meta": "Presented the research *Analyzing the Weather Parameters in PSHS-CVC*"
+        },
+        {
+          "id": "tr-globe",
+          "role": "Philippine Delegate",
+          "org": "First GLOBE Youth Camp",
+          "place": "Phetchaburi, TH",
+          "dates": "Nov 2019"
+        },
+        {
+          "id": "tr-kic",
+          "role": "Delegate",
+          "org": "Kids' Innovation Camp 2.0",
+          "place": "Batangas, PH",
+          "dates": "Nov 2019"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Programming",
+      "value": "Python, C++, Java, HTML5, low-code mobile development"
+    },
+    {
+      "label": "Scientific tools",
+      "value": "LaTeX, RStudio, wxMaxima, GeoGebra, SketchUp"
+    },
+    {
+      "label": "Organizing",
+      "value": "Program design, applicant review, stakeholder & government engagement, event operations, volunteer management"
+    },
+    {
+      "label": "Media",
+      "value": "Adobe Premiere Pro, Filmora, Canva, Microsoft Office, Google Workspace; film photography"
+    }
+  ],
+  "frames": [
+    {
+      "n": 1,
+      "value": "Curious",
+      "stage": "Elementary",
+      "voice": "From Cauayan City, Isabela, raised by two educators. Most of my questions started with why.",
+      "facts": [
+        "From Cauayan City, Isabela",
+        "Daughter of two educators: Dad in Chemistry, Inang in Araling Panlipunan",
+        "Cauayan City School of Excellence Inc. · 2010 – 2018",
+        "Silver Medal, Metrobank MTAP Math Challenge · 2014",
+        "Bronze Medal, Metrobank MTAP Math Challenge · 2017",
+        "1st Place, Press Conference: Copy Reading and Headline Writing · 2017 – 2018"
+      ]
+    },
+    {
+      "n": 2,
+      "value": "Driven",
+      "stage": "High school",
+      "voice": "Six years at Pisay taught me that a staircase is just many small steps.",
+      "facts": [
+        "Philippine Science High School – Cagayan Valley Campus · 2018 – 2024",
+        "Highest Honors · batch rank 2 of 88 · GWA 1.11 (1.00 = highest)",
+        "Excellence Awards in Physics, Computer Science, Research and Social Science",
+        "Challenge Winner, NYAS Junior Academy, over 150+ entries worldwide · 2022",
+        "Bronze Medal (two-time), International Astronomy and Astrophysics Competition · 2022, 2023",
+        "Paper on generative AI and Filipino essay assessment, submitted to NeurIPS 2024"
+      ]
+    },
+    {
+      "n": 3,
+      "value": "Bold",
+      "stage": "RSI",
+      "voice": "One summer at MIT, teaching a chatbot to help students outline their college essays.",
+      "facts": [
+        "Research Intern, Research Science Institute (RSI), MIT · Jun – Aug 2023",
+        "Mentored by Prof. Hal Abelson, David Y.J. Kim and Jeffrey Schiller",
+        "Built AltruBot, a block-based App Inventor app that uses ChatGPT to outline college essays",
+        "Designed for fairness and privacy from the start",
+        "Mehta Fellow; featured by the MIT App Inventor Foundation"
+      ]
+    },
+    {
+      "n": 4,
+      "value": "Rigorous",
+      "stage": "University",
+      "voice": "Physics taught me to distrust a result until I've derived it twice.",
+      "facts": [
+        "BS Applied Physics, National Institute of Physics, UP Diliman · Aug 2024 – present",
+        "GWA 1.83 (1.00 = highest)",
+        "Electrodynamics, quantum mechanics, theoretical mechanics, complex variables & PDEs",
+        "Computational physics in Python: finite-difference eigenvalue problems, root-finding",
+        "DOST Merit Scholar"
+      ]
+    },
+    {
+      "n": 5,
+      "value": "Complex",
+      "stage": "Research",
+      "voice": "Traffic is a physics problem pretending to be a commute.",
+      "facts": [
+        "Undergraduate Researcher, Complex Systems Team, NIP · Aug 2026 – present",
+        "Adviser: Dr. May T. Lim",
+        "Traffic-flow dynamics through visualization and image processing",
+        "Nonlinear dynamics and chaos (Strogatz), written up topic by topic",
+        "[FILL: outputs, posters]"
+      ]
+    },
+    {
+      "n": 6,
+      "value": "Safe",
+      "stage": "AI safety",
+      "voice": "AI safety isn't only a frontier-lab problem. It's ours too.",
+      "facts": [
+        "Director of Operations, Safe AI Philippines · Dec 2025 – present",
+        "Technical AI Safety course, BlueDot Impact · Dec 2025",
+        "Delegate, EAGxSingapore · 2025 & 2026",
+        "Leads the volunteer team across communications and digital projects",
+        "Working sessions with PauseAI Global on growing the movement among Filipino organizers"
+      ]
+    },
+    {
+      "n": 7,
+      "value": "Civic",
+      "stage": "AI governance",
+      "voice": "I've learned that policy is written in rooms, so I go to the rooms.",
+      "facts": [
+        "Represented Safe AI Philippines in the congressional technical working group on the proposed Artificial Intelligence Development and Regulation Act · 2026",
+        "Liaised with Cauayan City LGU on safeguarding AI tools in its systems · Dec 2025",
+        "Facilitated and emceed the AI Governance Accelerator, Cohort 1 (Feb – May 2026); organized its Demo Day",
+        "Launched Cohort 2 and the SAIPH volunteer programme",
+        "Designing the Recursive Self-Improvement (RSI) Policython, an 8-hour pilot for a Southeast Asian technical AI-governance course",
+        "Organizer, KapAIhan: AI Governance Kapihan Series"
+      ]
+    },
+    {
+      "n": 8,
+      "value": "Generous",
+      "stage": "Teaching",
+      "voice": "Most of what I know, someone once explained to me patiently. I pass it on.",
+      "facts": [
+        "Reviewer, DOST-SEI Undergraduate Scholarship Exam, including Mechanical Reasoning · 2026",
+        "Private tutor, Ateneo College Entrance Test · 2026",
+        "Physics Olympiad Training Coordinator, PSHS-CVC · 2022 – 2024",
+        "Trained 106 teachers and students from 18 senior high schools, NXplorers workshop · 2022",
+        "Volunteer teacher, Chemistry and Biology · 2020 – 2021"
+      ]
+    },
+    {
+      "n": 9,
+      "value": "Builder",
+      "stage": "Ventures",
+      "voice": "I like small tools that quietly fix a big annoyance.",
+      "facts": [
+        "Building an AI model-router plug-in that picks the right model and effort level per prompt",
+        "Syncode: Inaugural Winner, Malaysia Young Inventors Challenge, Entrepreneurs Edition · 2022",
+        "IntelliOutlet: IoT smart outlet with a chatbot web app; copyrighted · 2023",
+        "SmartAgri Hub: Champion, Shell NXplorers Challenge · 2021",
+        "CEO, The Altruistic Scholar · 2022 – 2024"
+      ]
+    },
+    {
+      "n": 10,
+      "value": "Patient",
+      "stage": "Film",
+      "voice": "Film makes you wait to see what you got. I've come to like that.",
+      "facts": [
+        "Shoots on a Kodak M38, bought from Carousell",
+        "Film stock: Kodak Gold 35mm"
+      ],
+      "cta": {
+        "label": "Open The Roll",
+        "href": "roll/"
+      }
+    }
+  ],
+  "epilogue": {
+    "label": "Frame 11 / Now",
+    "line": "Next: where physics, value, and governance intersect."
+  },
+  "info": {
+    "draft": true,
+    "body": [
+      "I'm Angel, an Applied Physics student at the University of the Philippines Diliman. I grew up in Cauayan City, Isabela, the daughter of two educators, Dad in Chemistry and Inang in Araling Panlipunan.",
+      "I like problems that refuse to stay in one box: traffic that behaves like a fluid, AI systems that behave like institutions, institutions that behave like weather. Most weeks I split my time between the Complex Systems Team at the National Institute of Physics and Safe AI Philippines, where I help Filipinos take part in deciding how AI gets built and governed.",
+      "In between, I teach, because explaining something is the fastest way to find out whether I actually understand it.",
+      "I also shoot film. It's slow, it's expensive, and you don't know what you got until days later. It has taught me more about patience than any class.",
+      "This site is ten frames from that roll. It isn't finished, and I'd rather it weren't. If something here resonates, write to me. I answer."
+    ],
+    "credits": "Characters animated with Mixamo. Inspired by Bonhomme's *10 ans* and by Bruno Simon's work. Set in Jost."
+  }
+}
