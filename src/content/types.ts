@@ -51,8 +51,9 @@ export interface RollPhoto {
   width: number;
   height: number;
   alt: string;
-  place: string;
-  year: string;
+  /** the caption: who or where */
+  title: string;
+  year?: string;
   stock: string;
   camera: string;
   redact?: { x: number; y: number; w: number; h: number; why?: string }[];

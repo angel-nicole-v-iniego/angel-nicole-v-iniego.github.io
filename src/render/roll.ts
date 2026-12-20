@@ -11,9 +11,9 @@ import { pad } from './frames.ts';
 const srcset = (id: string, widths: number[], ext: string) =>
   widths.map((w) => `img/${id}-${w}.${ext} ${w}w`).join(', ');
 
-/** "place · year · stock · camera", leaving out anything still unfilled */
+/** "title · year · stock · camera", leaving out anything missing or unfilled */
 export const captionText = (p: RollPhoto) =>
-  [p.place, p.year, p.stock, p.camera].filter((x) => x && !isFill(x)).join(' · ');
+  [p.title, p.year, p.stock, p.camera].filter((x): x is string => !!x && !isFill(x)).join(' · ');
 
 const frame = (p: RollPhoto, i: number, roll: Roll, gen: RollGenerated) => {
   const n = i + 1;

@@ -4,7 +4,6 @@ Everything here lives in `content/cv.json`. Unfilled items show on screen as das
 
 ## Missing facts `[FILL]`
 
-- [ ] **Roll captions**: place and year for each scan (`content/roll.json`). Camera and film are set: Kodak M38, Kodak Gold.
 - [ ] **Complex Systems Team outputs**: posters, talks, write-ups (Frame 5). Delete the line if none yet.
 - [ ] **CV PDF**: leave `contact.cvPdf` empty to use the print-to-PDF button, or add a path to a compiled PDF
 
@@ -35,8 +34,8 @@ Everything here lives in `content/cv.json`. Unfilled items show on screen as das
 ## Assets still needed
 
 - [x] Film scans for The Roll: 10 received (originals in `content/roll/`, manifest `content/roll.json`; `npm run roll` publishes them). The brief suggests 12–36; 10 works, more welcome.
-- [ ] **Captions** for each scan: place · year · stock · camera (`content/roll.json`)
+- [x] **Captions**: set for all nine photos. Add a `"year"` to any photo to show it too.
 - [ ] **Alt text** (DRAFT, I wrote it without naming anyone): edit to say who/what you'd like
-- [ ] **Consent**: 8 of the 10 show people, including two large group shots, a café table and a formal event. Check they're happy to be on a public site; drop any that aren't.
+- [x] **Consent**: the photo you had no permission for (old frame 04) is removed from the site.
 - [x] **roll-05**: licence plate blurred in the published copies (your scan is untouched; delete `redact` in roll.json to undo)
 - [ ] Avatar direction (faceless? hair, glasses, camera model)

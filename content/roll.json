@@ -1,5 +1,5 @@
 {
-  "_readme": "The Roll. Source scans live in content/roll/ (never modified); run `npm run roll` to publish them to public/roll/img/ (also runs on build). Order here = order on the strip. Captions render as tiny tracked caps: place · year · stock · camera. Alt text is DRAFT, written without identifying anyone. \"redact\" blurs a region (pixels in the 2000px scan) in the published copy only; delete it to undo. Remove a photo by deleting its entry.",
+  "_readme": "The Roll. Source scans live in content/roll/ (never modified); run `npm run roll` to publish them to public/roll/img/ (also runs on build). Order here = order on the strip. Captions render as tiny tracked caps: title · stock · camera (add an optional \"year\" field to show one). Alt text is DRAFT, written without identifying anyone. \"redact\" blurs a region (pixels in the 2000px scan) in the published copy only; delete it to undo. Remove a photo by deleting its entry.",
   "rebate": "ANVI 400",
   "photos": [
     {
@@ -8,8 +8,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "A concrete campus building with an arched entrance, a wide stair and clipped hedges under a clear blue sky.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "National Institute of Physics",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -19,8 +18,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "A sculptural white-and-glass building rising behind a wide lawn, apartment towers beyond.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "In Singapore",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -30,8 +28,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "A woman in glasses and a white top smiles at the camera in a dim bar, a bag over her shoulder.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "Angel",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -41,8 +38,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "A flash-lit night selfie of two friends, red taillights glowing behind them.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "Kuya Edrian Liao",
       "stock": "Kodak Gold",
       "camera": "Kodak M38",
       "redact": [
@@ -61,8 +57,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "Two people link arms and smile across a café table set with coffee and glasses of water.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "My Parents",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -72,8 +67,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "Five people in blazers and office wear pose together in a conference hall.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "With AI Safety Friends at Congress",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -83,8 +77,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "Four friends lean in around a late-night table of food baskets and drinks.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "With Physics Friends",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -94,8 +87,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "Four people smile from a restaurant table with cane chairs, warm light behind them.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "With VC Friends",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     },
@@ -105,8 +97,7 @@
       "width": 2000,
       "height": 1326,
       "alt": "A large group in barong and formal wear, with name tags, poses in front of a seal-patterned backdrop between Philippine and US flags.",
-      "place": "[FILL: place]",
-      "year": "[FILL: year]",
+      "title": "EducationUSA meetup",
       "stock": "Kodak Gold",
       "camera": "Kodak M38"
     }
