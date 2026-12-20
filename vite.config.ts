@@ -90,6 +90,8 @@ export default defineConfig({
   base: './',
   plugins: [cvContent()],
   build: {
+    // three.js lives in its own lazily loaded chunk (src/three/Figures.ts)
+    chunkSizeWarningLimit: 600,
     rollupOptions: {
       input: {
         index: resolve(root, 'index.html'),

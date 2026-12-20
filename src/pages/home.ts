@@ -138,6 +138,17 @@ async function intro() {
   await preloader.run();
   document.documentElement.classList.remove('is-loading');
   stack?.start();
+  // the 3D figures load once the page is up, so they never hold up the intro
+  if (stack) {
+    let started = false;
+    const go = () => {
+      if (started) return;
+      started = true;
+      void loadFigures();
+    };
+    addEventListener('scroll', go, { once: true, passive: true });
+    setTimeout(go, 2600);
+  }
 
   const tl = gsap.timeline({ delay: 0.12 });
   preloader.exit(tl, 0);
@@ -149,4 +160,12 @@ async function intro() {
     .add(fig.walkTo(stopX, 2.6), 1.25)
     .add(fig.raiseCamera(), '+=0.35')
     .add(() => void fig.breathe(), '+=0.1');
+}
+
+/* ---------------- Angel in the frames (WebGL, motion only) ---------------- */
+
+async function loadFigures() {
+  const { initFigures } = await import('../three/Figures.ts');
+  const cards = [...document.querySelectorAll<HTMLElement>('.stack .frame[data-frame]')];
+  initFigures(cards);
 }

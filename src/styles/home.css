@@ -245,3 +245,17 @@ html.is-loading, html.is-loading body { overflow: hidden; }
   .page-home { --title-w: 90vw; }
   .ui-caption { bottom: 1rem; letter-spacing: 0.22em; }
 }
+
+/* ---------- Angel in the frames (3D, drawn by src/three/Figures.ts) ---------- */
+.frame-stage { position: relative; }
+.frame-figure {
+  position: absolute;
+  left: calc(50% - var(--display-size) * 1.3);
+  top: calc(var(--display-size) * -0.45);
+  width: calc(var(--display-size) * 2.6);
+  height: calc(var(--display-size) * 1.4);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.8s var(--ease-out);
+}
+.frame-figure.is-ready { opacity: 1; }

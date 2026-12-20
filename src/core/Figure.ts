@@ -6,7 +6,7 @@ import { HERO } from '../render/hero.ts';
  * units; negative = swing forward (she faces right). Rotations are written as
  * `rotate(a cx cy)` attributes so nested joints (shoulder → elbow) compose correctly.
  *
- * Step 5 swaps this for a Three.js GLB character; the state shape stays the same.
+ * The hero keeps this flat drawing; the ten frames use the 3D figure in src/three/.
  */
 
 const J = {

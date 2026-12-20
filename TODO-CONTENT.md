@@ -38,4 +38,4 @@ Everything here lives in `content/cv.json`. Unfilled items show on screen as das
 - [ ] **Alt text** (DRAFT, I wrote it without naming anyone): edit to say who/what you'd like
 - [x] **Consent**: the photo you had no permission for (old frame 04) is removed from the site.
 - [x] **roll-05**: licence plate blurred in the published copies (your scan is untouched; delete `redact` in roll.json to undo)
-- [ ] Avatar direction (faceless? hair, glasses, camera model)
+- [x] Avatar direction: long hair, round glasses, black double-breasted coat (CEO), faceless
