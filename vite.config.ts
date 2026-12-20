@@ -6,6 +6,7 @@ import { renderEpilogue, renderFrames } from './src/render/frames.ts';
 import { heroSVG } from './src/render/hero.ts';
 import { renderRoll, rollData } from './src/render/roll.ts';
 import { esc, plain } from './src/render/inline.ts';
+import { renderInfo } from './src/render/info.ts';
 import type { CV, Roll, RollGenerated } from './src/content/types.ts';
 
 const root = import.meta.dirname;
@@ -82,7 +83,9 @@ function fillContent(html: string): string {
     .replaceAll('{{cv}}', html.includes('{{cv}}') ? renderCV(cv) : '')
     .replaceAll('{{hero}}', html.includes('{{hero}}') ? heroSVG() : '')
     .replaceAll('{{frames}}', html.includes('{{frames}}') ? renderFrames(cv) : '')
-    .replaceAll('{{epilogue}}', html.includes('{{epilogue}}') ? renderEpilogue(cv) : '');
+    .replaceAll('{{epilogue}}', html.includes('{{epilogue}}') ? renderEpilogue(cv) : '')
+    .replaceAll('{{info}}', html.includes('{{info}}') ? renderInfo(cv, './') : '')
+    .replaceAll('{{info-up}}', html.includes('{{info-up}}') ? renderInfo(cv, '../') : '');
 }
 
 export default defineConfig({

@@ -1,7 +1,10 @@
 import '@fontsource-variable/jost';
 import '../styles/tokens.css';
 import '../styles/roll.css';
+import '../styles/micro.css';
 import { Strip } from '../core/Strip.ts';
+import { initMicroUI } from '../core/MicroUI.ts';
+import { setTitleProgress } from '../core/TitleBar.ts';
 
 interface Shot { n: number; alt: string; caption: string; avif: string; webp: string; jpg: string }
 
@@ -10,6 +13,15 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
 const viewport = document.querySelector<HTMLElement>('.roll-viewport')!;
 const strip = new Strip(viewport);
+const ui = initMicroUI({
+  // the centred photo opens; the rest of the strip drags
+  cursorWord: (el) => {
+    const photo = el.closest<HTMLElement>('.roll-photo');
+    if (photo) return Number(photo.dataset.open) === strip.index ? 'View' : '';
+    return el.closest('.roll-viewport') ? 'Drag' : null;
+  },
+});
+const infoOpen = () => !!document.querySelector('dialog.info[open]');
 const current = document.querySelector<HTMLElement>('.roll-current')!;
 const arrows = document.querySelectorAll<HTMLButtonElement>('.roll-controls [data-step]');
 
@@ -59,6 +71,7 @@ function preload(i: number) {
 
 function open(i: number) {
   opener = document.activeElement as HTMLElement;
+  ui.sound.shutter();
   show(i);
   box.showModal();
   document.documentElement.classList.add('has-lightbox');
@@ -81,8 +94,12 @@ box.addEventListener('close', () => {
 });
 box.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
 box.querySelector('.lightbox-close')!.addEventListener('click', close);
+const step = (by: number) => {
+  ui.sound.tick();
+  show(shown + by);
+};
 box.querySelectorAll<HTMLButtonElement>('.lightbox-btn[data-step]').forEach((b) =>
-  b.addEventListener('click', () => show(shown + Number(b.dataset.step))),
+  b.addEventListener('click', () => step(Number(b.dataset.step))),
 );
 // click on the dark surround closes; click on the photo does nothing
 box.addEventListener('click', (e) => { if (e.target === box || e.target === box.querySelector('.lightbox-figure')) close(); });
@@ -92,31 +109,36 @@ let sx = 0, sy = 0;
 box.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; });
 box.addEventListener('pointerup', (e) => {
   const dx = e.clientX - sx, dy = e.clientY - sy;
-  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) show(shown + (dx < 0 ? 1 : -1));
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) step(dx < 0 ? 1 : -1);
   else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.3) close();
 });
 
 /* ---------- strip wiring ---------- */
 strip.onOpen = open;
+let first = true;
 strip.onChange = (i) => {
   current.textContent = pad(i + 1);
   arrows[0].disabled = i <= 0;
   arrows[1].disabled = i >= strip.count - 1;
+  setTitleProgress(i + 1, strip.count, `${pad(i + 1)} · The Roll`);
+  if (!first) ui.sound.tick();
+  first = false;
 };
 strip.onChange(0);
 arrows.forEach((b) => b.addEventListener('click', () => strip.step(Number(b.dataset.step))));
 
 addEventListener('keydown', (e) => {
-  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.metaKey || e.ctrlKey || e.altKey || infoOpen()) return;
   if (box.open) {
-    if (e.key === 'ArrowRight') show(shown + 1);
-    else if (e.key === 'ArrowLeft') show(shown - 1);
+    if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
     else return;
   } else {
     if (e.key === 'ArrowRight') strip.step(1);
     else if (e.key === 'ArrowLeft') strip.step(-1);
     else if (e.key === 'Home') strip.go(0);
     else if (e.key === 'End') strip.go(strip.count - 1);
+    else if (/^[1-9]$/.test(e.key) && Number(e.key) <= strip.count) strip.go(Number(e.key) - 1);
     else return;
   }
   e.preventDefault();

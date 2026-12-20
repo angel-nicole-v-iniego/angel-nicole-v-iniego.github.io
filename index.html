@@ -27,7 +27,11 @@
     <!-- Fixed micro-UI -->
     <header class="ui ui-top">
       <a class="monogram" href="#top" aria-label="ANVI, back to the top">ANVI</a>
-      <nav aria-label="Site"><a class="label-link" href="./cv/">CV</a></nav>
+      <nav aria-label="Site" class="ui-nav">
+        <button class="ui-btn ui-sound" type="button" aria-pressed="false" hidden><span>Sound</span> <span class="ui-sound-state">off</span><span class="ui-bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+        <a class="label-link" href="./cv/">CV</a>
+        <button class="ui-btn ui-info" type="button" aria-haspopup="dialog" aria-controls="info" aria-label="Info" hidden><span aria-hidden="true">i</span></button>
+      </nav>
     </header>
     <p class="ui ui-caption" aria-hidden="true"><span class="ui-caption-text">Scroll to discover</span></p>
 
@@ -56,6 +60,7 @@
       </div>
       {{epilogue}}
     </main>
+    {{info}}
 
     <script type="module" src="./src/pages/home.ts"></script>
   </body>
