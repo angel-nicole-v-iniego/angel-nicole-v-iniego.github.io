@@ -2,7 +2,7 @@
    /cv: classic mode. Typographic, black on white, printable.
    ========================================================= */
 
-.page-cv { --gutter: clamp(1.25rem, 4vw, 3.5rem); --label-col: 14rem; }
+.page-cv { --gutter: clamp(1.25rem, 4vw, 3.5rem); --label-col: 14rem; --grain: 0.08; }
 
 /* ---------- Top bar ---------- */
 .cv-bar {

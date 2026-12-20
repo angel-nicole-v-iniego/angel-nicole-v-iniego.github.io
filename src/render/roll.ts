@@ -31,7 +31,7 @@ const frame = (p: RollPhoto, i: number, roll: Roll, gen: RollGenerated) => {
           <source type="image/avif" srcset="${srcset(p.id, gen.widths, 'avif')}" sizes="${sizes}">
           <source type="image/webp" srcset="${srcset(p.id, gen.widths, 'webp')}" sizes="${sizes}">
           <img src="img/${p.id}-${mid}.jpg" width="${p.width}" height="${p.height}" alt="${esc(p.alt)}"${p.height > p.width ? ' data-portrait' : ''}
-               loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async" draggable="false">
+               loading="${i < 3 ? 'eager' : 'lazy'}"${i === 0 ? ' fetchpriority="high"' : ''} decoding="async" draggable="false">
         </picture>
       </button>
       <div class="roll-edge roll-edge-bottom" aria-hidden="true"><span>▸ ${n}</span><span>${n}A</span><span>${esc(roll.rebate)} · ${pad(n)}</span></div>

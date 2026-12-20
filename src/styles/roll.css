@@ -269,3 +269,6 @@
 @media (prefers-reduced-motion: reduce) {
   .is-live .roll-photo img, .lightbox-figure img { transition: none; }
 }
+
+/* the scans carry their own grain: keep the overlay light here */
+.page-roll { --grain: 0.06; }

@@ -31,25 +31,58 @@ function cvContent(): Plugin {
         if ([CV_PATH, ROLL_PATH, ROLL_GEN_PATH].includes(file)) server.ws.send({ type: 'full-reload' });
       });
     },
-    transformIndexHtml(html) {
-      const cv = loadCV();
-      if (html.includes('{{roll}}')) {
-        const [roll, gen] = loadRoll();
-        html = html
-          .replaceAll('{{roll}}', renderRoll(roll, gen))
-          .replaceAll('{{rollData}}', rollData(roll, gen))
-          .replaceAll('{{rollCount}}', String(roll.photos.length).padStart(2, '0'));
-      }
-      return html
-        .replaceAll('{{title}}', esc(cv.meta.title))
-        .replaceAll('{{description}}', esc(plain(cv.meta.description)))
-        .replaceAll('{{name}}', esc(cv.identity.name))
-        .replaceAll('{{cv}}', html.includes('{{cv}}') ? renderCV(cv) : '')
-        .replaceAll('{{hero}}', html.includes('{{hero}}') ? heroSVG() : '')
-        .replaceAll('{{frames}}', html.includes('{{frames}}') ? renderFrames(cv) : '')
-        .replaceAll('{{epilogue}}', html.includes('{{epilogue}}') ? renderEpilogue(cv) : '');
+    transformIndexHtml(html, ctx) {
+      return socialTags(fillContent(html), ctx.path, loadCV());
     },
   };
+}
+
+/**
+ * Link-preview tags (Open Graph / Twitter) for every page, from the page's own
+ * <title> and description. Preview crawlers need absolute URLs, so they come
+ * from meta.url in cv.json.
+ */
+function socialTags(html: string, path: string, cv: CV): string {
+  const site = cv.meta.url.replace(/\/?$/, '/');
+  const page = site + path.replace(/^\//, '').replace(/index\.html$/, '');
+  const title = html.match(/<title>([^<]*)<\/title>/)?.[1] ?? esc(cv.meta.title);
+  const description = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '';
+  const image = `${site}og.png`;
+  const alt = esc(`The word ANVI in thin white lines on black, with ${cv.identity.name}'s character holding a film camera between the V and the I.`);
+  const tags = `
+    <link rel="canonical" href="${page}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="${esc(cv.identity.monogram)}" />
+    <meta property="og:title" content="${title}" />
+    <meta property="og:description" content="${description}" />
+    <meta property="og:url" content="${page}" />
+    <meta property="og:image" content="${image}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="${alt}" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>`;
+  return html.replace('</head>', tags);
+}
+
+/** Fills the {{placeholders}} from content/cv.json and the Roll files. */
+function fillContent(html: string): string {
+  const cv = loadCV();
+  if (html.includes('{{roll}}')) {
+    const [roll, gen] = loadRoll();
+    html = html
+      .replaceAll('{{roll}}', renderRoll(roll, gen))
+      .replaceAll('{{rollData}}', rollData(roll, gen))
+      .replaceAll('{{rollCount}}', String(roll.photos.length).padStart(2, '0'));
+  }
+  return html
+    .replaceAll('{{title}}', esc(cv.meta.title))
+    .replaceAll('{{description}}', esc(plain(cv.meta.description)))
+    .replaceAll('{{name}}', esc(cv.identity.name))
+    .replaceAll('{{cv}}', html.includes('{{cv}}') ? renderCV(cv) : '')
+    .replaceAll('{{hero}}', html.includes('{{hero}}') ? heroSVG() : '')
+    .replaceAll('{{frames}}', html.includes('{{frames}}') ? renderFrames(cv) : '')
+    .replaceAll('{{epilogue}}', html.includes('{{epilogue}}') ? renderEpilogue(cv) : '');
 }
 
 export default defineConfig({

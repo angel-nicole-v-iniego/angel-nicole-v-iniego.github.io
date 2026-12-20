@@ -144,3 +144,31 @@ mark.fill::before { content: '+ '; font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* ---------- Film grain ----------
+   One fixed layer of monochrome noise over every page. It is oversized and
+   jumps to a new offset eight times a second (transform only, so it stays on
+   the compositor). Still for reduced motion; gone in print. */
+body::after {
+  content: '';
+  position: fixed;
+  inset: -50%;
+  z-index: 2147483000;
+  pointer-events: none;
+  opacity: var(--grain, 0.14);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='9 0 0 0 -4.5 9 0 0 0 -4.5 9 0 0 0 -4.5 0 6 0 0 -3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  will-change: transform;
+  animation: grain 1s steps(1) infinite;
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  12.5% { transform: translate(-7%, 4%); }
+  25% { transform: translate(5%, -9%); }
+  37.5% { transform: translate(-11%, -3%); }
+  50% { transform: translate(9%, 7%); }
+  62.5% { transform: translate(-4%, 11%); }
+  75% { transform: translate(12%, -6%); }
+  87.5% { transform: translate(-9%, -10%); }
+}
+@media (prefers-reduced-motion: reduce) { body::after { animation: none; } }
+@media print { body::after { display: none; } }

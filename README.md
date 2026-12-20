@@ -17,6 +17,7 @@ Anything still starting with `[FILL` shows as a dashed placeholder and is listed
 npm install
 npm run dev      # local preview
 npm run build    # static site in dist/
+npm run og       # after a build: remakes public/og.png, the link-preview image (needs Chrome)
 ```
 
 Pushing to `main` builds and deploys to GitHub Pages.

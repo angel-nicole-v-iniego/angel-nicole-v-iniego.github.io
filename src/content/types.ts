@@ -33,7 +33,7 @@ export interface Frame {
 }
 
 export interface CV {
-  meta: { title: string; description: string; updated: string };
+  meta: { title: string; description: string; /** the live site's address, for link previews */ url: string; updated: string };
   identity: { name: string; monogram: string; headline: string; location: string };
   contact: { email: string; links: Link[]; cvPdf: string };
   profile: string;
