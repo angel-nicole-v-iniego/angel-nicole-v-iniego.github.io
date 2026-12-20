@@ -237,22 +237,6 @@
       ]
     },
     {
-      "id": "building",
-      "title": "Building",
-      "entries": [
-        {
-          "id": "build-router",
-          "role": "AI model-router plug-in",
-          "org": "Independent project",
-          "meta": "In development",
-          "dates": "2026 – Present",
-          "bullets": [
-            "Building a lightweight plug-in that picks the right model and effort level for each prompt."
-          ]
-        }
-      ]
-    },
-    {
       "id": "leadership",
       "title": "Leadership",
       "entries": [
@@ -683,7 +667,6 @@
       "stage": "Ventures",
       "voice": "I like small tools that quietly fix a big annoyance.",
       "facts": [
-        "Building an AI model-router plug-in that picks the right model and effort level per prompt",
         "Syncode: Inaugural Winner, Malaysia Young Inventors Challenge, Entrepreneurs Edition · 2022",
         "IntelliOutlet: IoT smart outlet with a chatbot web app; copyrighted · 2023",
         "SmartAgri Hub: Champion, Shell NXplorers Challenge · 2021",

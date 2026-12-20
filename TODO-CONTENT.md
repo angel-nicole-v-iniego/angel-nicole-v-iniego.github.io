@@ -6,7 +6,6 @@ Everything here lives in `content/cv.json`. Unfilled items show on screen as das
 
 - [ ] **Roll captions**: place and year for each scan (`content/roll.json`). Camera and film are set: Kodak M38, Kodak Gold.
 - [ ] **Complex Systems Team outputs**: posters, talks, write-ups (Frame 5). Delete the line if none yet.
-- [ ] **Model-router plug-in**: name and link once it has them (`build-router`). It shows as "AI model-router plug-in · In development" for now.
 - [ ] **CV PDF**: leave `contact.cvPdf` empty to use the print-to-PDF button, or add a path to a compiled PDF
 
 ## Settled (Dec 2026)
