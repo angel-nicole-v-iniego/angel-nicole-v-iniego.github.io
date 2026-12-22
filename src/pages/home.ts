@@ -14,6 +14,11 @@ import { titleForFilmLabel } from '../core/TitleBar.ts';
 const motion = document.documentElement.classList.contains('motion');
 const $ = <T extends Element = HTMLElement>(s: string) => document.querySelector<T>(s)!;
 
+// With motion and WebGL the boxes in the frames start empty and Angel reveals them.
+// Decided up front, so words never show and then vanish; undone if the 3D fails to start.
+const story = motion && canDraw3D();
+document.documentElement.classList.toggle('story', story);
+
 let pauseScroll: (paused: boolean) => void = () => {};
 const ui = initMicroUI({
   onInfo: (open) => pauseScroll(open),
@@ -203,7 +208,27 @@ async function intro() {
 /* ---------------- Angel in the frames (WebGL, motion only) ---------------- */
 
 async function loadFigures() {
-  const { initFigures } = await import('../three/Figures.ts');
-  const cards = [...document.querySelectorAll<HTMLElement>('.stack .frame[data-frame]')];
-  initFigures(cards);
+  if (!story) return;
+  const showAll = () => document.documentElement.classList.remove('story');
+  const late = setTimeout(showAll, 12000); // very slow connection: don't keep the words waiting
+  try {
+    const { initFigures } = await import('../three/Figures.ts');
+    const cards = [...document.querySelectorAll<HTMLElement>('.stack .frame[data-frame]')];
+    const figures = initFigures(cards, {
+      onOpen: () => ui.sound.shutter(),
+      onStep: () => ui.sound.step(),
+      onLost: showAll,
+    });
+    if (!figures) showAll();
+  } catch {
+    showAll(); // the words matter more than the walk
+  } finally {
+    clearTimeout(late);
+  }
+}
+
+function canDraw3D(): boolean {
+  const gl = document.createElement('canvas').getContext('webgl2');
+  gl?.getExtension('WEBGL_lose_context')?.loseContext();
+  return !!gl;
 }

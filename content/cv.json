@@ -556,132 +556,181 @@
     {
       "n": 1,
       "value": "Curious",
-      "stage": "Elementary",
-      "voice": "From Cauayan City, Isabela, raised by two educators. Most of my questions started with why.",
-      "facts": [
-        "From Cauayan City, Isabela",
-        "Daughter of two educators: Dad in Chemistry, Inang in Araling Panlipunan",
-        "Cauayan City School of Excellence Inc. · 2010 – 2018",
-        "Silver Medal, Metrobank MTAP Math Challenge · 2014",
-        "Bronze Medal, Metrobank MTAP Math Challenge · 2017",
-        "1st Place, Press Conference: Copy Reading and Headline Writing · 2017 – 2018"
+      "story": [
+        {
+          "from": "Train Rides and Fried Chicken",
+          "text": "Train rides have never been the same since I learned about graph theory. My silent frustration while waiting in line turned into curiosity: What is the ideal number of stations in Quezon City? How far apart should stations be to serve every commuter efficiently? This is how my mind works. I look for patterns and savor the world through experience."
+        },
+        {
+          "from": "Train Rides and Fried Chicken",
+          "text": "Café Mezzanine served the best Chinese-style fried chicken I’ve ever tasted: crispy, golden brown, and perfectly tender, with a sweet-and-savory gravy. As the chef at home, I wondered how to recreate it for my family. Would a path that optimizes for the crispiest texture lead to a less tender chicken? Or could I balance both through a carefully chosen set of edges?"
+        },
+        {
+          "from": "A Lifelong Goal",
+          "text": "But beyond memorizing stations, my real goal is to stay curious forever. As long as I keep stepping into the world and finding it fascinating, I’ll always have something to think about. Curiosity is my gift, and I grow it by practicing it and sharing the wonder with the people around me."
+        }
       ]
     },
     {
       "n": 2,
       "value": "Driven",
-      "stage": "High school",
-      "voice": "Six years at Pisay taught me that a staircase is just many small steps.",
-      "facts": [
-        "Philippine Science High School – Cagayan Valley Campus · 2018 – 2024",
-        "Highest Honors · batch rank 2 of 88 · GWA 1.11 (1.00 = highest)",
-        "Excellence Awards in Physics, Computer Science, Research and Social Science",
-        "Challenge Winner, NYAS Junior Academy, over 150+ entries worldwide · 2022",
-        "Bronze Medal (two-time), International Astronomy and Astrophysics Competition · 2022, 2023",
-        "Paper on generative AI and Filipino essay assessment, submitted to NeurIPS 2024"
+      "story": [
+        {
+          "from": "THE Vibe",
+          "text": "Eldest siblings give off a distinct vibe, and you’ll know it when you see it. At barely five feet, I might not make it obvious, but it’s there. It’s in the way I remind everyone to clean up after themselves after eating, in the way I let everyone walk ahead of me, and in how my parents summon me whenever something techy in the house needs fixing."
+        },
+        {
+          "from": "My Grandfather’s Untapped Potential",
+          "text": "“I could have been good at school, if only I weren’t left-handed,” my grandfather once told my mother. I wish I could have asked him: What did you dream of becoming? Where did you see yourself? His story reminds me never to take education for granted, and to honor the potential he never got to use."
+        },
+        {
+          "from": "THE Vibe",
+          "text": "Everywhere I go, I give off THE vibe: the eldest-sister mindset of being a role model and improving what’s already there. It gives me a sense of purpose. At home, at school, and in my community, embracing my role as an eldest sister has become my starting point for understanding who I am."
+        }
       ]
     },
     {
       "n": 3,
       "value": "Bold",
-      "stage": "RSI",
-      "voice": "One summer at MIT, teaching a chatbot to help students outline their college essays.",
-      "facts": [
-        "Research Intern, Research Science Institute (RSI), MIT · Jun – Aug 2023",
-        "Mentored by Prof. Hal Abelson, David Y.J. Kim and Jeffrey Schiller",
-        "Built AltruBot, a block-based App Inventor app that uses ChatGPT to outline college essays",
-        "Designed for fairness and privacy from the start",
-        "Mehta Fellow; featured by the MIT App Inventor Foundation"
+      "story": [
+        {
+          "from": "Train Rides and Fried Chicken",
+          "text": "I expected to learn about research at the Research Science Institute (RSI), and I did. What I didn’t expect was how much the friendships I made there would change the way I think. Over late-night conversations and long dinners, we talked about everything from the social contract to Ozempic, transformer models, and oncology. I started to embrace ideas across disciplines, and that helped me find my voice."
+        },
+        {
+          "from": "The Questions People Overlook",
+          "text": "“I don’t think I’ll continue.” My friend’s words struck me. She was struggling to write the personal statement for her college application. That summer at RSI, I had built AltruBot, a tool to help with application essays, so I urged her to try it."
+        },
+        {
+          "from": "The Questions People Overlook",
+          "text": "When she told it about her love of chess, AltruBot suggested she write about a specific match and compare the sacrifices she made in the game with the ones she made to succeed in school. She finished an essay that captured her story, and she was later admitted to the university she applied to. The experience showed me the value of asking the questions people overlook."
+        }
       ]
     },
     {
       "n": 4,
       "value": "Rigorous",
-      "stage": "University",
-      "voice": "Physics taught me to distrust a result until I've derived it twice.",
-      "facts": [
-        "BS Applied Physics, National Institute of Physics, UP Diliman · Aug 2024 – present",
-        "GWA 1.83 (1.00 = highest)",
-        "Electrodynamics, quantum mechanics, theoretical mechanics, complex variables & PDEs",
-        "Computational physics in Python: finite-difference eigenvalue problems, root-finding",
-        "DOST Undergraduate Merit Scholar · 2024 – present"
+      "story": [
+        {
+          "from": "Lately",
+          "text": "I’ve fallen for the fundamentals. I came across Richard Feynman’s lectures online and expected them to be complicated. Instead, I was amazed at how something as simple as the definition of a derivative can explain position, velocity, and acceleration."
+        },
+        {
+          "from": "Engineering, With People in Mind",
+          "text": "In my first week at RSI, I signed up for a physics and engineering class. I was fascinated to learn how cars work and how radios operate, and I learned that engineering has a common theme: minimize the input, maximize the output."
+        },
+        {
+          "from": "Where Code Meets Language",
+          "text": "I studied AI-written essays in Filipino, a language AI systems aren’t actively trained on. The results alarmed and fascinated me: the AI-written essays scored about the same as essays by students, with no statistically significant difference. That led me to a more important question. How do we adapt to AI’s presence in academic writing?"
+        }
       ]
     },
     {
       "n": 5,
       "value": "Complex",
-      "stage": "Research",
-      "voice": "Traffic is a physics problem pretending to be a commute.",
-      "facts": [
-        "Undergraduate Researcher, Complex Systems Team, NIP · Aug 2026 – present",
-        "Adviser: Dr. May T. Lim",
-        "Traffic-flow dynamics through visualization and image processing",
-        "Nonlinear dynamics and chaos (Strogatz), written up topic by topic",
-        "[FILL: outputs, posters]"
+      "story": [
+        {
+          "from": "Train Rides and Fried Chicken",
+          "text": "On one of my favorite train trips, my gut took me to the world’s oldest Chinatown: Binondo, in the heart of Manila. Stepping out of Recto station, I was hit by a cacophony of sensations: 20,000 people, and jeepney smoke mingling with street-food aromas. My thoughts drifted onto another track, and I imagined myself as one of Miss Peregrine’s peculiars, seeing Victorian London’s Devil’s Acre in its shadows."
+        },
+        {
+          "from": "Train Rides and Fried Chicken",
+          "text": "I walked the shortest path, picturing each passerby as a syndrigast and wondering what their peculiarity might be. Then I started mapping the area in my head without meaning to. How would I optimize a walking tour for first-time visitors? What if I built a weighted graph for a food trip, accounting for reviews and price points?"
+        },
+        {
+          "from": "Engineering, With People in Mind",
+          "text": "When I look at my surroundings, I see engineering as the bridge to more efficient construction planning, supply chains that give farmers more of the benefit, and better public transportation. That’s why I’m drawn to operations research and to studying technology alongside the humanities."
+        }
       ]
     },
     {
       "n": 6,
       "value": "Safe",
-      "stage": "AI safety",
-      "voice": "AI safety isn't only a frontier-lab problem. It's ours too.",
-      "facts": [
-        "Director of Operations, Safe AI Philippines · Dec 2025 – present",
-        "Keynote, *Bridging Faith and Frontier AI Risk in Asia* (AISA & Future of Life Institute) · 2026",
-        "Technical AI Safety course, BlueDot Impact · Dec 2025",
-        "Delegate, EAGxSingapore · 2025 & 2026",
-        "Leads the volunteer team across communications and digital projects",
-        "Working sessions with PauseAI Global on growing the movement among Filipino organizers",
-        "Secured a BlueDot Impact Rapid Grant (USD 700) for Safe AI Philippines · Nov 2026"
+      "story": [
+        {
+          "from": "The Algorithm in the Driver’s Seat",
+          "text": "One evening, on my way to the bus station, I booked a Grab ride expecting nothing more than a quiet trip. Instead, I heard a firsthand account of a news story I had read that same day. The article described how the game-like incentive systems and algorithms in ride-hailing apps like Grab were leaving drivers underpaid. I had always seen AI and algorithms as tools for making lives better. That ride showed me a different reality."
+        },
+        {
+          "from": "The Algorithm in the Driver’s Seat",
+          "text": "I realized that algorithms built to maximize efficiency and profit can ignore the people whose lives they shape. As someone deeply interested in technology, I took that personally. Algorithms should serve the people they touch."
+        },
+        {
+          "from": "The Algorithm in the Driver’s Seat",
+          "text": "The ride left me with a burning question: how can we build AI systems that balance innovation with humanity? I don’t have the answers yet, but I hope to one day design technology that puts fairness first, because we can, and should, do better for the people around us."
+        }
       ]
     },
     {
       "n": 7,
       "value": "Civic",
-      "stage": "AI governance",
-      "voice": "I've learned that policy is written in rooms, so I go to the rooms.",
-      "facts": [
-        "Represented Safe AI Philippines in the congressional technical working group on the proposed Artificial Intelligence Development and Regulation Act · 2026",
-        "Liaised with Cauayan City LGU on safeguarding AI tools in its systems · Dec 2025",
-        "Facilitated and emceed the AI Governance Accelerator, Cohort 1 (Feb – May 2026); organized its Demo Day",
-        "Launched Cohort 2 and the SAIPH volunteer programme",
-        "Designing the Recursive Self-Improvement (RSI) Policython, an 8-hour pilot for a Southeast Asian technical AI-governance course",
-        "Organizer, KapAIhan: AI Governance Kapihan Series"
+      "story": [
+        {
+          "from": "When Pride Wins the Vote",
+          "text": "I took a deep breath as the final stretch of my school’s Model UN conference came down to the vote on resolutions. As chair, I had been running committee sessions since 7 AM. As the votes came in, a string of “yes” from one bloc followed by a cascade of “no” from the other, it was clear that pride had won out over collaboration."
+        },
+        {
+          "from": "When Pride Wins the Vote",
+          "text": "That day taught me that true collaboration takes more than effort pointed in the same direction. It takes a shared purpose. Since then, I’ve looked at teamwork with an added dimension: the shared goal. I want to be someone who doesn’t just build my own skills but shares them to lift up the people around me."
+        },
+        {
+          "from": "Technology That Serves, Not Replaces",
+          "text": "What do a student, a farmer, and a government worker have in common? A shared goal. Ours was to bring technology to farmers, and it began when I let go of what I thought I knew. The experience taught me humility, respect, and the importance of listening. I believe those are the keys to truly serving people."
+        }
       ]
     },
     {
       "n": 8,
       "value": "Generous",
-      "stage": "Teaching",
-      "voice": "Most of what I know, someone once explained to me patiently. I pass it on.",
-      "facts": [
-        "Reviewer, DOST-SEI Undergraduate Scholarship Exam, including Mechanical Reasoning · 2026",
-        "Private tutor, Ateneo College Entrance Test · 2026",
-        "Physics Olympiad Training Coordinator, PSHS-CVC · 2022 – 2024",
-        "Trained 106 teachers and students from 18 senior high schools, NXplorers workshop · 2022",
-        "Volunteer teacher, Chemistry and Biology · 2020 – 2021"
+      "story": [
+        {
+          "from": "THE Vibe",
+          "text": "At school, it’s the you-might-do-better-if-you-try-this conversations I have with younger schoolmates. Before me, my upperclassmen took the time to share tips not just for surviving school but for excelling and enjoying learning. Thinking hard about my own experiences and sharing them is my way of paying it forward."
+        },
+        {
+          "from": "A Birthday in the Mountains",
+          "text": "It started the night before. I was in the kitchen doing mise en place for the next day’s menu. Then my sister needed help with an art project, so we brainstormed a pop-up card design that worked her own flair into papier-mâché. At 1 AM, Dad found us still working in the living room and joined us for a past-midnight apple snack before we all went to bed."
+        },
+        {
+          "from": "Christmas, on the Radio",
+          "text": "I saw joy in every kid finally getting what they’d wished for all year, in thrilling market trips, and in a mother asking for a new hairstyle. I felt their joy, and it made me grateful for what I already have. I may not get to talk about Filipino Christmas on the radio yet, but I found a new meaning in it: finding joy in others, and giving thanks."
+        }
       ]
     },
     {
       "n": 9,
       "value": "Builder",
-      "stage": "Ventures",
-      "voice": "I like small tools that quietly fix a big annoyance.",
-      "facts": [
-        "Syncode: Inaugural Winner, Malaysia Young Inventors Challenge, Entrepreneurs Edition · 2022",
-        "IntelliOutlet: IoT smart outlet with a chatbot web app; copyrighted · 2023",
-        "SmartAgri Hub: Champion, Shell NXplorers Challenge · 2021",
-        "CEO, The Altruistic Scholar · 2022 – 2024"
+      "story": [
+        {
+          "from": "Technology That Serves, Not Replaces",
+          "text": "When I was eight, I heard about two mechanical rice harvesters that farmers had burned in a nearby town. As my aunt, a farmer herself, explained, the machines weren’t broken. The farmers saw them as a threat to their jobs. A question took root in me then, and I still carry it: how can I create technology that serves rather than replaces?"
+        },
+        {
+          "from": "Technology That Serves, Not Replaces",
+          "text": "I built a farmer certification app with no-code tools. I had first pictured building the app and its database from scratch, but the office needed something that worked, and keeping it simple got it there. Technology doesn’t have to be complex to have an impact. It just needs to serve a purpose."
+        },
+        {
+          "from": "Running a Team Like a Company",
+          "text": "I felt like the CEO of a small company. I split the work into divisions (hardware, software, writing, and data gathering) so they could move forward in parallel, while I kept track of how every piece fit together. Before this, I tended to do everything myself. This experience taught me to delegate based on each person’s skills and passions, to stay calm when plans change, and to lean on mentors."
+        }
       ]
     },
     {
       "n": 10,
       "value": "Patient",
-      "stage": "Film",
-      "voice": "Film makes you wait to see what you got. I've come to like that.",
-      "facts": [
-        "Shoots on a Kodak M38, bought from Carousell",
-        "Film stock: Kodak Gold 35mm"
+      "story": [
+        {
+          "from": "Camping Is a Mindset",
+          "text": "It was my first time. Sleeping on flat ground in the rain with my feet sticking out of the tent was not the best introduction. Day one reflection: I did not understand camping. But three days is a long time, and I wanted to make it count."
+        },
+        {
+          "from": "Adjusting the Lens",
+          "text": "When I reread my essays from the year before, I could tell I had been holding back part of myself. I had written about who I thought people wanted to see, not who I am or what I truly want. I worked hard to change that by thinking deeper and being honest."
+        },
+        {
+          "from": "Adjusting the Lens",
+          "text": "A gap year, I realized, isn’t so bad after all. It felt like adjusting the lens to the perfect angle before taking the shot. By being honest, I hope to find a community that believes in me, my curiosity, and my dreams, just as I’ve learned to believe again."
+        }
       ],
       "cta": {
         "label": "Open The Roll",

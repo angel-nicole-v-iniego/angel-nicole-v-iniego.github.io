@@ -3,25 +3,31 @@ import { esc, inline } from './inline.ts';
 
 /**
  * The ten frames as real, static HTML (indexable, screen-reader friendly, printable).
- * Step 3's stack engine animates these same sections; with reduced motion or no
- * WebGL they simply stay like this.
+ * Each is a numeral, its value, and boxes holding passages from Angel's essays.
+ * With motion and WebGL the boxes start empty and she walks over them to reveal
+ * the words (src/core/Story.ts); otherwise everything is simply there to read.
  */
 
 export const pad = (n: number) => String(n).padStart(2, '0');
 
 const frame = (f: Frame) => `
-<section class="frame" id="frame-${pad(f.n)}" data-frame="${f.n}" data-label="Frame ${pad(f.n)}: ${esc(f.value)}" aria-labelledby="frame-${pad(f.n)}-h">
+<section class="frame frame-story" id="frame-${pad(f.n)}" data-frame="${f.n}" data-label="Frame ${pad(f.n)}: ${esc(f.value)}" aria-labelledby="frame-${pad(f.n)}-h">
+  <h2 class="visually-hidden" id="frame-${pad(f.n)}-h">Frame ${pad(f.n)}: ${esc(f.value)}</h2>
   <div class="frame-stage" aria-hidden="true">
     <p class="frame-numeral">${f.n}</p>
     <p class="frame-value">${esc(f.value)}</p>
-  </div>
-  <div class="frame-copy">
-    <h2 class="frame-h" id="frame-${pad(f.n)}-h">Frame ${pad(f.n)}: ${esc(f.value)}<span class="frame-stage-name"> · ${esc(f.stage)}</span></h2>
-    <p class="frame-voice">${inline(f.voice)}</p>
-    <ul class="frame-facts">${f.facts.map((x) => `<li>${inline(x)}</li>`).join('')}</ul>${
-      f.cta ? `\n    <a class="pill frame-cta" href="./${esc(f.cta.href)}">${esc(f.cta.label)} <span aria-hidden="true">→</span></a>` : ''
-    }
-  </div>
+    <p class="frame-hint"><span class="hint-mouse">Walk her over the boxes</span><span class="hint-touch">Tap a box and she’ll walk there</span></p>
+  </div>${f.story
+    .map(
+      (t, i) => `
+  <div class="tile tile-${i + 1}">
+    <p class="tile-from"><span class="tile-n" aria-hidden="true">${i + 1}</span> ${esc(t.from)}</p>
+    <p class="tile-text">${inline(t.text)}</p>
+  </div>`,
+    )
+    .join('')}${
+    f.cta ? `\n  <a class="pill frame-cta" href="./${esc(f.cta.href)}">${esc(f.cta.label)} <span aria-hidden="true">→</span></a>` : ''
+  }
 </section>`;
 
 export function renderFrames(cv: CV): string {

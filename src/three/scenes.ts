@@ -98,11 +98,13 @@ export interface Scene {
   pose: Pose;
   /** props used by this scene (built once, shown only here) */
   props: Object3D[];
+  /** scenery: the props stay by the numeral when she walks off. Otherwise she carries on as she is, prop in hand. */
+  fixed?: boolean;
   /** called every frame after the pose: t in seconds */
   tick(c: Character, t: number): void;
 }
 
-const breathe = (c: Character, t: number) => {
+export const breathe = (c: Character, t: number) => {
   c.joints.spine.rotation.x += Math.sin(t * 1.7) * 0.012;
   c.joints.head.rotation.x += Math.sin(t * 1.7 + 0.6) * 0.01;
 };
@@ -137,7 +139,7 @@ export function buildScenes(c: Character): Record<number, Scene> {
   const scenes: Record<number, Scene> = {
     // 1 · Curious: at the foot of the 1, looking up at it, hand on her chin
     1: {
-      side: 'right', gap: 0.06, yaw: -28, props: [],
+      side: 'right', gap: 0.06, yaw: -28, props: [], fixed: true,
       pose: {
         head: [-26, -18, 6],
         shoulderR: [-34, 0, 44], elbowR: [-140, 0, 0], wristR: [0, 0, 0],
@@ -150,7 +152,7 @@ export function buildScenes(c: Character): Record<number, Scene> {
     },
     // 2 · Driven: climbing a small staircase toward the 2
     2: {
-      side: 'right', gap: 0.02, yaw: -62, props: [P.stairs],
+      side: 'right', gap: 0.02, yaw: -62, props: [P.stairs], fixed: true,
       pose: {
         lift: 0.16,
         thighL: [-48, 0, 0], kneeL: [52, 0, 0], ankleL: [-4, 0, 0],
@@ -202,7 +204,7 @@ export function buildScenes(c: Character): Record<number, Scene> {
     },
     // 5 · Complex: traffic at her feet, stop and go; she points at the jam
     5: {
-      side: 'right', gap: 0.12, yaw: -18, props: P.cars,
+      side: 'right', gap: 0.12, yaw: -18, props: P.cars, fixed: true,
       pose: {
         head: [22, -16, 0],
         shoulderR: [-68, 0, 22], elbowR: [-4, 0, 0],
@@ -238,7 +240,7 @@ export function buildScenes(c: Character): Record<number, Scene> {
     },
     // 7 · Civic: at a lectern, making the case
     7: {
-      side: 'right', gap: 0.08, yaw: -14, props: [P.lectern],
+      side: 'right', gap: 0.08, yaw: -14, props: [P.lectern], fixed: true,
       pose: {
         shoulderR: [-34, 0, 12], elbowR: [-44, 0, 0],
         shoulderL: [-58, 0, 38], elbowL: [-48, 0, 0],

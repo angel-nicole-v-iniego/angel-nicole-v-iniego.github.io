@@ -26,9 +26,8 @@ export interface Section {
 export interface Frame {
   n: number;
   value: string;
-  stage: string;
-  voice: string;
-  facts: string[];
+  /** passages from Angel's essays: `from` is the essay's title, `text` her words */
+  story: { from: string; text: string }[];
   cta?: { label: string; href: string };
 }
 

@@ -85,7 +85,7 @@ export class Stack {
     this.holdStart = [];
     let y = 0;
     this.cards.forEach((_, c) => {
-      const hold = c === 0 ? 0.3 * vh : Math.max(0.55 * vh, this.overflow[c] + 0.35 * vh);
+      const hold = c === 0 ? 0.3 * vh : Math.max(0.8 * vh, this.overflow[c] + 0.5 * vh);
       this.holdStart[c] = y;
       this.segs.push({ start: y, end: y + hold, kind: 'hold', card: c });
       y += hold;

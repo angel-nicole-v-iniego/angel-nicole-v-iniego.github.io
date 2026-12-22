@@ -4,7 +4,6 @@ Everything here lives in `content/cv.json`. Unfilled items show on screen as das
 
 ## Missing facts `[FILL]`
 
-- [ ] **Complex Systems Team outputs**: posters, talks, write-ups (Frame 5). Delete the line if none yet.
 - [ ] **CV PDF**: leave `contact.cvPdf` empty to use the print-to-PDF button, or add a path to a compiled PDF
 
 ## Settled (Dec 2026)
@@ -27,7 +26,7 @@ Everything here lives in `content/cv.json`. Unfilled items show on screen as das
 
 ## Copy to approve (DRAFT, written by me)
 
-- [ ] **Voice lines** for all ten frames (`frames[].voice`)
+- [x] **Frames**: passages from Angel's own essays (`frames[].story` in `content/cv.json`), revealed as she walks over them
 - [ ] **Info panel** bio (`info.body`) and credits (`info.credits`). The Mixamo credit only holds if we end up using Mixamo.
 - [ ] **Profile** paragraph (`profile`), adapted from your AI-safety CV
 

@@ -14,6 +14,7 @@ export function renderInfo(cv: CV, base = './'): string {
   const keys: [string, string][] = [
     ['↑ ↓', 'Previous / next frame'],
     ['1 – 9, 0', 'Jump to a frame (0 is Frame 10)'],
+    ['Tab', 'Walk her to the next box'],
     ['← →', 'Previous / next photo on The Roll'],
     ['I', 'This panel'],
     ['M', 'Sound on / off'],

@@ -3,6 +3,7 @@
  *
  *  - tick():    the film advancing a frame (a short mechanical click and rasp)
  *  - shutter(): a leaf-shutter press, two quick clicks
+ *  - step():    a soft footstep as she walks
  *  - hover():   a very faint tick when pointing at something you can press
  *  - motion(v): a soft projector whir that rises with scrolling speed
  *
@@ -125,6 +126,15 @@ export class Sound {
     this.burst(t, 0.035, 2600, 1.4, 0.22);
     this.thump(t, 140, 0.12);
     this.burst(t + 0.045, 0.06, 1200, 0.8, 0.06); // the rasp of the film settling
+  }
+
+  /** a soft footstep */
+  step(): void {
+    const ctx = this.live;
+    if (!ctx) return;
+    const t = ctx.currentTime + 0.002;
+    this.burst(t, 0.03, 700 + Math.random() * 250, 0.9, 0.05);
+    this.thump(t, 95, 0.035);
   }
 
   shutter(): void {

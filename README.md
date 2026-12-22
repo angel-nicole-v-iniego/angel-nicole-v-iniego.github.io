@@ -33,5 +33,13 @@ Angel appears twice: a flat SVG drawing in the hero (`src/render/hero.ts`, rigge
 `src/core/Figure.ts`), and a 3D figure in each of the ten frames, built from primitives
 in Three.js (`src/three/Character.ts`; poses and props per frame in `src/three/scenes.ts`).
 The 3D code loads only after the intro, only with motion on and WebGL available; otherwise
-the frames show just their numerals. `npm run dev`, then open `/dev/character.html` or
+every box simply shows its text. `npm run dev`, then open `/dev/character.html` or
 `/dev/scenes.html` to preview her (those pages are not part of the built site).
+
+## The story
+
+Each frame holds three passages from Angel's essays: `frames[].story` in `content/cv.json`
+(`from` is the essay's title, `text` her words). With motion and WebGL the boxes start empty;
+she follows the cursor (or walks to a tapped or focused box) and a box fills with words when
+she steps on it (`src/core/Story.ts` reveals, `src/three/Figures.ts` walks her).
+Without either, all the text is there from the start.
